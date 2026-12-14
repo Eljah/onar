@@ -4,6 +4,8 @@
 
 ## Новые исследования
 
+- [v11 — Самоподъём со спины, расчёты и GIF](forester_v11/README.md)
+
 - [v10 · Вставание, стабилизация и составная стопа](forester_v10/README.md) — [GIF](forester_v10/results/onar-rise.gif), [расчёт подъёма](forester_v10/results/rescue.csv).
 
 - [v09 · Переступание пней и компенсация крена](forester_v09/README.md) — [графики](forester_v09/results/terrain.png), [итог по режимам](forester_v09/results/verdict.csv), [исходники и таблицы](archives/onar-v09.zip).
