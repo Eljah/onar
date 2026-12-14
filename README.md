@@ -4,6 +4,8 @@
 
 ## Новые исследования
 
+- [v10 · Вставание, стабилизация и составная стопа](forester_v10/README.md) — [GIF](forester_v10/results/onar-rise.gif), [расчёт подъёма](forester_v10/results/rescue.csv).
+
 - [v09 · Переступание пней и компенсация крена](forester_v09/README.md) — [графики](forester_v09/results/terrain.png), [итог по режимам](forester_v09/results/verdict.csv), [исходники и таблицы](archives/onar-v09.zip).
 
 - [v08 · Лесная дорога шириной 3 м](forester_v08/README.md) — [габарит при отходе](forester_v08/cad/road.png), [расчёт зазоров](forester_v08/results/road.csv), [архив](archives/onar-v08.zip).
