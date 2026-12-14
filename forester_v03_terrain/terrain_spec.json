@@ -1,0 +1,140 @@
+{
+  "project": "FORESTER-10",
+  "revision": "0.3-terrain-study",
+  "date": "2026-12-14",
+  "base_spec_sha256": "aebe4e6afeab686f76e41979baea80f44e61c1272ab8d27c92d8e6b631b0acce",
+  "scope": "Further quasi-static calculation: planted staggered feet, posture selection and gravitationally vertical trees on planar slopes. No walking or dynamic soil model.",
+  "unchanged_hardware": [
+    "no outriggers",
+    "20,000 kg assigned machine mass",
+    "two 2.4 x 1.1 m soles",
+    "v02 arm/leg lengths",
+    "v02 saws and grippers"
+  ],
+  "posture_search": {
+    "crouch_min": 0.0,
+    "crouch_max": 1.0,
+    "crouch_step": 0.05,
+    "hip_x_shift_m": [
+      -0.3,
+      0.0,
+      0.3
+    ],
+    "foot_half_stagger_m": [
+      -0.6,
+      -0.3,
+      0.0,
+      0.3,
+      0.6
+    ],
+    "right_foot_x": "s",
+    "left_foot_x": "-s",
+    "foot_y_m": [
+      -1.0,
+      1.0
+    ],
+    "objective": "Minimum worst peak pressure over required loads, subject to other stated constraints",
+    "coarse_pose_keys": [
+      "capture",
+      "tilt45",
+      "horizontal",
+      "crown_contact",
+      "placement",
+      "release"
+    ],
+    "final_validation": "Full sampled trajectory of selected candidate; exact CAD selected-pose validation separately",
+    "secondary_solution": "Also report the smallest capture crouch satisfying a 64 kPa target if such candidate exists; do not replace the minimum-pressure result."
+  },
+  "slopes": {
+    "axes": [
+      "X",
+      "Y"
+    ],
+    "degrees": [
+      -10,
+      -5,
+      -3,
+      0,
+      3,
+      5,
+      10
+    ],
+    "positive_axis_definition": "Positive component of gravity in that terrain-plane axis (downslope)",
+    "initial_tree_axis": "negative normalized gravity",
+    "initial_butt_m": [
+      2.6,
+      0.0,
+      0.42
+    ],
+    "tree_rotation_target_axis": [
+      0,
+      1,
+      0
+    ]
+  },
+  "pressure_model": {
+    "name": "unilateral affine foundation",
+    "law": "p(x,y)=max(0,a+b*x+c*y)",
+    "unknowns": [
+      "a",
+      "b",
+      "c"
+    ],
+    "equilibrium": [
+      "integral(p)=N",
+      "integral(x*p)=My",
+      "integral(y*p)=-Mx"
+    ],
+    "interpretation": "Equal linear normal compliance under a rigidly coupled support-plane idealization. This is an assumed pressure distribution, not a measured forest soil law.",
+    "target_kpa": 80.0,
+    "sensitivity_limits_kpa": [
+      40,
+      60,
+      80,
+      120
+    ]
+  },
+  "baseline": {
+    "height_m": 20.0,
+    "dbh_m": 0.25,
+    "tree_mass_scenario": "upper bound from base spec",
+    "cg_fraction_H": [
+      0.32,
+      0.45
+    ],
+    "feed_force_N": [
+      -16000,
+      16000
+    ],
+    "capture_cut_force_N": 5000,
+    "capture_cut_directions": [
+      "+X",
+      "-X",
+      "+Y",
+      "-Y"
+    ]
+  },
+  "mass_envelope": {
+    "heights_m": [
+      12,
+      16,
+      20,
+      22
+    ],
+    "max_upper_mass_kg": 1000,
+    "coarse_mass_step_kg": 50,
+    "boundary_refinement_kg": 5,
+    "derive_dbh_from": "m=(pi/4)*D^2*H*f*rho*(1+k_crown), with f=0.5, rho=1000 kg/m3 and k_crown=0.30. Apply the separate payload-force factor 1.30 only in the force equations.",
+    "saw_switch_cut_m": 0.32,
+    "separate_mission_filter_kg": 800,
+    "require_both_sides_of_saw_switch": true
+  },
+  "limitations": [
+    "Not an operational load chart",
+    "Finite pose grid may miss a better or unsafe posture",
+    "No gait transition into staggered stance is modeled",
+    "Whole branch stripping and flexible crown contacts are not solved",
+    "A pose must also pass selected CAD collision review before being described as a geometric candidate",
+    "No equality between interface mapping and proven dynamic stability"
+  ]
+}

@@ -1,0 +1,437 @@
+{
+  "revision": "0.3-terrain-study",
+  "date": "2026-12-14",
+  "files": [
+    {
+      "path": "CALCULATION_NOTES_RU.md",
+      "bytes": 14180,
+      "sha256": "6e174106e3fd8fe253805eb32779d2722fe0d7aade403f7a90d8bd6169cca328"
+    },
+    {
+      "path": "README.md",
+      "bytes": 16210,
+      "sha256": "3a555e2b144fda1b157de13cf177e17867257c09f82b4fed0bfa580fa29f5e39"
+    },
+    {
+      "path": "analysis/Build.java",
+      "bytes": 1631,
+      "sha256": "9b0939e67e5b10710df8aecd61b5529865cfa80aa0d3fe52a0e4ca3a64aaafc8"
+    },
+    {
+      "path": "analysis/Compile.java",
+      "bytes": 682,
+      "sha256": "8e67b093ec879b5e236aa7138788c7ea1882204caf5adb0638746907196de0d7"
+    },
+    {
+      "path": "analysis/METHOD_RU.md",
+      "bytes": 23826,
+      "sha256": "b79458d9f6a458b07bcfa8d0ce9db350230b61a668e8d19b9e378a0314d308af"
+    },
+    {
+      "path": "analysis/README.md",
+      "bytes": 4675,
+      "sha256": "0dbd48c9396167c7a2f80def38a7012df7a7d257ea2aef83ace0f17203568cdd"
+    },
+    {
+      "path": "analysis/build_validation.json",
+      "bytes": 3368,
+      "sha256": "32737032e30947e809504dddf1c6f396b00461120581f7a2ceb3f06dc1c94c39"
+    },
+    {
+      "path": "analysis/plot_results.py",
+      "bytes": 7535,
+      "sha256": "fd2b75324c33d8bdadc51b3b7b032d130109660ba2906e233eb9183820f09bd0"
+    },
+    {
+      "path": "analysis/pom.xml",
+      "bytes": 1044,
+      "sha256": "7abbfe6746952077de3e93bc50f4983b73919abf689d77e1fc8321159cd6d2cf"
+    },
+    {
+      "path": "analysis/src/ContactFoundation.java",
+      "bytes": 28457,
+      "sha256": "c9e8595dc3a642fd3050e854c597300958c8a564488492b1fd5633fcf380eb33"
+    },
+    {
+      "path": "analysis/src/ForesterAnalysis.java",
+      "bytes": 54176,
+      "sha256": "c18312b0b63a505bd7ab87ffe91943f1836f692b3c66aa41a107d004460abd72"
+    },
+    {
+      "path": "analysis/src/TerrainAnalysis.java",
+      "bytes": 41651,
+      "sha256": "d90ff9c5d5f86f3540ddab6b6e921e8e6dbbd71dec6bc94e86b5ca37b3a748f7"
+    },
+    {
+      "path": "analysis/target/forester-terrain-0.3.0.jar",
+      "bytes": 89977,
+      "sha256": "8cf9f33d60cff1234e458f6a1caa66605728b4627e75acc483624efa5b90846c"
+    },
+    {
+      "path": "base_machine_spec.json",
+      "bytes": 5902,
+      "sha256": "aebe4e6afeab686f76e41979baea80f44e61c1272ab8d27c92d8e6b631b0acce"
+    },
+    {
+      "path": "cad/README_CAD.md",
+      "bytes": 9989,
+      "sha256": "0482c762dcbac9ca953c3fc1b27425f9218cddd161ddd998e79a02941e64ebf4"
+    },
+    {
+      "path": "cad/build_selected_geometry.py",
+      "bytes": 21893,
+      "sha256": "61e8a51eabcb82106c999728ac4c54f760e904095c4392f5eb91ca88b473353b"
+    },
+    {
+      "path": "cad/mesh_X_+0__capture.json",
+      "bytes": 867989,
+      "sha256": "86af32eae4c6f0fe3b2f6cd76f79782d1b0a79470bea1d3db1df3eae57d73969"
+    },
+    {
+      "path": "cad/mesh_X_+0__placement.json",
+      "bytes": 893516,
+      "sha256": "73db5372206bf149a7fe36f7452f24a2f15f6f3c2f127b5316aea78002168bc1"
+    },
+    {
+      "path": "cad/mesh_X_+10__capture.json",
+      "bytes": 891592,
+      "sha256": "2b27e5937e0c13d08bd9f0f38eb77543fb8513ce750f44e762c54fb635016b9f"
+    },
+    {
+      "path": "cad/mesh_X_+3__capture.json",
+      "bytes": 889939,
+      "sha256": "fc8ebe33bba2972b2dd7783b9c36bfd70f9a1a937ba751fa34c21bf4eb1cb689"
+    },
+    {
+      "path": "cad/mesh_X_+3__placement.json",
+      "bytes": 898349,
+      "sha256": "b9b88ac2d468c4206db8869d1ce8eab056fa52a36274491dddba78d4f80931cd"
+    },
+    {
+      "path": "cad/mesh_X_+5__capture.json",
+      "bytes": 890101,
+      "sha256": "1eeb5569b01ed848629832c01648a3ca3d9396bcb6a329c1068720b9184a8c14"
+    },
+    {
+      "path": "cad/mesh_X_+5__placement.json",
+      "bytes": 898049,
+      "sha256": "f579f92bfaf8cd4d488f023ca97cddce13d6ff1b8927d4b0d8329a8952de80ba"
+    },
+    {
+      "path": "cad/pose_X_+0__capture.step",
+      "bytes": 4289968,
+      "sha256": "cc5badf9f81fbaed95c0581ad81d9788aecb76c02a08a2ec238868ce570d3047"
+    },
+    {
+      "path": "cad/pose_X_+0__placement.step",
+      "bytes": 4335330,
+      "sha256": "45bfe0f59e70162ef307f31b861cd7f47b3ede2887c9ffa96aedd9efe6964009"
+    },
+    {
+      "path": "cad/pose_X_+10__capture.step",
+      "bytes": 4370827,
+      "sha256": "cdc753c4bc086462db719a65a33f9ca815ef856bc9343280fc36eb1b116e57ce"
+    },
+    {
+      "path": "cad/pose_X_+3__capture.step",
+      "bytes": 4377507,
+      "sha256": "23f7c375990828def71fde57f236723d0c7e3e92a57d38cba5916bce1b840651"
+    },
+    {
+      "path": "cad/pose_X_+3__placement.step",
+      "bytes": 4342369,
+      "sha256": "7c3785acfc9145e6b38287c799d311968817e5a3ef9e5d15fe7416a3b3b2d797"
+    },
+    {
+      "path": "cad/pose_X_+5__capture.step",
+      "bytes": 4379612,
+      "sha256": "c394e25ed77a9dca75b2b84b38436ea96dbcf9fbde457cfa71068fbcc1263f5c"
+    },
+    {
+      "path": "cad/pose_X_+5__placement.step",
+      "bytes": 4343971,
+      "sha256": "919a4bc35b29349db7c40ad6b85909750a9b1198ad9c2fac3ede3782a89bc328"
+    },
+    {
+      "path": "cad/precheck_saw_foot_slope.py",
+      "bytes": 4243,
+      "sha256": "c98ada7af68a363eae92f67515833a466220f380fc002418e8aaa1fbb34be984"
+    },
+    {
+      "path": "cad/render_selected_poses.py",
+      "bytes": 8512,
+      "sha256": "70762e7876b8d6b5ecd98500b0a328a6a14f13cdb97d580cf5700a3d8c62c3f2"
+    },
+    {
+      "path": "cad/renderer_validation.json",
+      "bytes": 252,
+      "sha256": "8b59c8a7b63c4ae7f4cc0793e8ce734ff8280a217298f7c8b565b9add108a37d"
+    },
+    {
+      "path": "cad/review_selected_geometry.py",
+      "bytes": 4981,
+      "sha256": "2647c4c4c421d7dd2f2c1e69e44a6d95c57ba2cc0a7b543cf4c0c806c3a00e61"
+    },
+    {
+      "path": "cad/selected_geometry_review.json",
+      "bytes": 4506,
+      "sha256": "860cbf20fec3b5b9341e55156bc2dffc14d2627a17951ff68e8c8160f2abe5c4"
+    },
+    {
+      "path": "cad/terrain_X10_collision.png",
+      "bytes": 70050,
+      "sha256": "14a974bf5edec8c6ee7bf357f7560defc1d58902e9d621d85da2f25924a21945"
+    },
+    {
+      "path": "cad/terrain_X5_capture.png",
+      "bytes": 112935,
+      "sha256": "6786729b25566acf902fbb6361f9cdb5ac2c85aa382f56df244cfa5983004a22"
+    },
+    {
+      "path": "cad/terrain_X5_placement.png",
+      "bytes": 126967,
+      "sha256": "9466fd18efaa9a364d35378639615974c34a668481716895889b32da6f198654"
+    },
+    {
+      "path": "cad/validation.json",
+      "bytes": 2875,
+      "sha256": "7f8b38b2bc89ff906694e3f6f008adeca378ae1c8f0a5fd5dbdc3e1bdc90681b"
+    },
+    {
+      "path": "provenance.json",
+      "bytes": 1320,
+      "sha256": "5776e1f5d47138b39aaa6b501540f480f5c47e32a173fe1838dbe7836933fd30"
+    },
+    {
+      "path": "report/build_report.py",
+      "bytes": 15892,
+      "sha256": "5526507f50ca0513835cfbe78fde8da028d5ce03747d36bbb3689c53f61cc6f7"
+    },
+    {
+      "path": "report/compute_clamp_requirement.py",
+      "bytes": 2635,
+      "sha256": "4ce041e363fce15d3541bcfcebb53efe2ab1135ad49427000ce475085b3b153f"
+    },
+    {
+      "path": "report/figures/mass_pressure_branches.png",
+      "bytes": 83891,
+      "sha256": "101935bca16a061525544dcf186b65ce5b946829f8377768c136388949cb0518"
+    },
+    {
+      "path": "report/figures/pressure_comparison.png",
+      "bytes": 68808,
+      "sha256": "c1326c17874d2f2383d3054a2105689bab9dfc33c51803d73cba46d43c7480ea"
+    },
+    {
+      "path": "report/figures/pressure_footprints.png",
+      "bytes": 104608,
+      "sha256": "76e62ea5e12908525dc45a47f4330d04cc5fe37bbc81eea41880d7fd8a2177b7"
+    },
+    {
+      "path": "report/figures/slope_pressure.png",
+      "bytes": 76995,
+      "sha256": "5db9cc020aff4f3738212b7eca1da225cb2cf2b35f7b8f5c5e99189eff0df4ae"
+    },
+    {
+      "path": "report/forester_10m_v03_terrain_report.pdf",
+      "bytes": 656154,
+      "sha256": "9302f275ca3323bfb830397833eb45788dff5110ea7436128fdf9e78303eb4f0"
+    },
+    {
+      "path": "report/plot_mass_geometry.py",
+      "bytes": 2893,
+      "sha256": "b031395661823dd0a6721439f20bd50944981b42c852cb3e6c7fbec66c464a09"
+    },
+    {
+      "path": "report/plot_supplement.py",
+      "bytes": 6096,
+      "sha256": "3ace3a692cfd3e38568f8d9a513f1c819912b41bc4a8371a54b0b5ca67465ef9"
+    },
+    {
+      "path": "report/report_style.py",
+      "bytes": 6112,
+      "sha256": "9d0dffb704df133cb2a14611918812b8230d22fa96a78ce65699fc0235113924"
+    },
+    {
+      "path": "report/report_validation.json",
+      "bytes": 4154,
+      "sha256": "7e2a3e5da7cfd63a85404203baa3988025f95e6ea3f715161278c48709cf894a"
+    },
+    {
+      "path": "report/static_sections.py",
+      "bytes": 10906,
+      "sha256": "94c02f5f6854350ffde56a79cce39094e143c18643476916e0dd5f553e65497a"
+    },
+    {
+      "path": "report/summarize_joint_demands.py",
+      "bytes": 2115,
+      "sha256": "4caab4d853d846d63394d8702773872ecf03658a39a6df9993a141afd97f1429"
+    },
+    {
+      "path": "results/baseline_summary.json",
+      "bytes": 686889,
+      "sha256": "2798b52f0031241e1501da9155f68954fb081a410691e11cc02f32a0469c4c2d"
+    },
+    {
+      "path": "results/contact_area_lower_bound.json",
+      "bytes": 1246,
+      "sha256": "06429820df23d076840e353b78c2ae81ccb8bc66aa1bd48831cecf5445b4e107"
+    },
+    {
+      "path": "results/contact_foundation_checks.json",
+      "bytes": 2044,
+      "sha256": "2e66ef1da8d96caa08529a98002260e6d622969b3e12b848466e67fca6841d60"
+    },
+    {
+      "path": "results/flat_mass_envelope.png",
+      "bytes": 225298,
+      "sha256": "568c0345a75d67ca4edb1c83156c763c43c4580eda74d07482623f606a891cb8"
+    },
+    {
+      "path": "results/flat_model_and_stance_comparison.json",
+      "bytes": 14712,
+      "sha256": "d2c1f76059a34fbebb01712d30821313b4fb60ccbfdbf4e2216c748f09fa943c"
+    },
+    {
+      "path": "results/foot_pressure_maps.png",
+      "bytes": 155073,
+      "sha256": "83f04fe4522c49041fb6582709b76f126fe3d290f1ac2710aa9481a5b4d0e16f"
+    },
+    {
+      "path": "results/gripper_clamp_requirement.json",
+      "bytes": 2065,
+      "sha256": "aa82a562a05b167a98b08dcabeb9a4b735f963d7021d01f9589e08ee5fc24956"
+    },
+    {
+      "path": "results/independent_contact_review.json",
+      "bytes": 23314,
+      "sha256": "4d0655652d3f104da6f04b4cf7f6356de019dbf15f186f26de0d2ba707695620"
+    },
+    {
+      "path": "results/independent_terrain_review.json",
+      "bytes": 7522,
+      "sha256": "d912ace3a47b018ab424d69a7e7085da833580d4fa78021877ef618240945a67"
+    },
+    {
+      "path": "results/mass_envelope.csv",
+      "bytes": 14582,
+      "sha256": "4fe312eefca718ccb0c2f0c5c5e7900ef09ddec9eb4602ee900cf8ac2a3cf055"
+    },
+    {
+      "path": "results/mass_envelope.json",
+      "bytes": 567391,
+      "sha256": "4e1809712677dc9d5874a53f6b150cfd93845df55ccbbec4a59cae3e576ef720"
+    },
+    {
+      "path": "results/mass_geometry_thresholds.json",
+      "bytes": 1179,
+      "sha256": "c0bb73fdf3f3eb1512157eb1c86a8ca53ddf1391860fa898985096c1f5db935e"
+    },
+    {
+      "path": "results/mass_geometry_thresholds.png",
+      "bytes": 166014,
+      "sha256": "72aa9fdd76085a2800497c0eb3cb4db748d54defecd452d9b3adb1b08797dd3b"
+    },
+    {
+      "path": "results/numeric_checks.json",
+      "bytes": 797,
+      "sha256": "62ec8833b26284665087b38e3234099f947b7f85bb1576ef59be8a1de1e08aae"
+    },
+    {
+      "path": "results/posture_and_slopes.png",
+      "bytes": 208786,
+      "sha256": "aed9302ad669f2f994404425b17a35f0c4942943b4defbf0fd71ffa4cd661f17"
+    },
+    {
+      "path": "results/saw_foot_slope_precheck.csv",
+      "bytes": 1059,
+      "sha256": "58da8afb75b0444691e92835d67c0b5f411965f58905b934a6b644a7f1e3b00b"
+    },
+    {
+      "path": "results/saw_foot_slope_precheck.json",
+      "bytes": 16906,
+      "sha256": "c722750516ca90d8d9f9e9867286c63b407283844d251d0a49872aaa531653fd"
+    },
+    {
+      "path": "results/search_candidates.csv",
+      "bytes": 808782,
+      "sha256": "90cdecbe339b9e34bf6ed45287a82b68852a8b3c775aa5f67c8fab1892d2f65b"
+    },
+    {
+      "path": "results/search_candidates.json",
+      "bytes": 14737392,
+      "sha256": "a0e31ea91d313dbe71ab075d041a9bd700d1e52a0a12e9282247077c6f8aacd9"
+    },
+    {
+      "path": "results/selected_joint_demands.json",
+      "bytes": 20230,
+      "sha256": "2fa02c6c4ed14ded0189afcb7d7f9ee5915b7c21a5e5bf0d2d92d696d7037839"
+    },
+    {
+      "path": "results/selected_poses.json",
+      "bytes": 1225720,
+      "sha256": "1dc4ba64fbfba50afddea66bceffb50d33e9192c734b0a3cbf65a621c2a06e86"
+    },
+    {
+      "path": "results/selected_trajectories.json",
+      "bytes": 65419190,
+      "sha256": "6c14b4d79a5567977b7f63859f5502235c880a115cfd1234ceb865263ba12702"
+    },
+    {
+      "path": "review/CompileAudit.java",
+      "bytes": 857,
+      "sha256": "16f7d7871bdc7376df00b104175232608624769322ee5f284456c96b3ccc670f"
+    },
+    {
+      "path": "review/ContactAudit.java",
+      "bytes": 1891,
+      "sha256": "b5a3de38d3fb2dfebf12ade85c6854a064f18d2b77494fab8852f671b89030ad"
+    },
+    {
+      "path": "review/METHOD_REVIEW_RU.md",
+      "bytes": 7580,
+      "sha256": "ef7218d59d6c552699f48965b0c2953eb478541b0e7ccf5f09ffa1dde3f7125c"
+    },
+    {
+      "path": "review/contact_quadrature.py",
+      "bytes": 3906,
+      "sha256": "05f5aee3687f07ab742a9ab489c90db7c1074177cb4c2fd1880d472b124284cb"
+    },
+    {
+      "path": "review/run_contact_review.py",
+      "bytes": 5105,
+      "sha256": "b9a20cc0428d03f25d7aa78243683ee2e4cae7ff73cf9a5409b0245bf76780b9"
+    },
+    {
+      "path": "review/verify_terrain_results.py",
+      "bytes": 11107,
+      "sha256": "86a00e073916aa2fd36e748d40917c884768c43535c34db1d016b2fa48e584cc"
+    },
+    {
+      "path": "run_analysis.cmd",
+      "bytes": 213,
+      "sha256": "38d6d997d078709a7c3db8403a05681b6c68e6bc0362c403280fe42a1e4dcd98"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 3048,
+      "sha256": "b6a2eb8c19d826cc3ea29f05c18f336e902a9cd8aebe46f8a53e40cd7fb29c38"
+    },
+    {
+      "path": "terrain_spec.json",
+      "bytes": 3668,
+      "sha256": "fb9c8d942fb07354924a16ffb434a00d54263f7569b90d9db9126ae4d5750992"
+    },
+    {
+      "path": "verification_summary.json",
+      "bytes": 1981,
+      "sha256": "cc167e8a9c49a0ec6f4400b1980bf16d98effff2366214b959cf0717665d37b5"
+    },
+    {
+      "path": "verify_project.py",
+      "bytes": 7585,
+      "sha256": "2caabeca8d2b7526a35a62214d69c2a7e36da0e2c4c763728cf8fcbda616ae3a"
+    }
+  ],
+  "excluded": "Regenerable class directories, Python caches, report preview rasters, log files and progress checkpoints. Final JAR, all model sources, final calculation results and review reports included."
+}

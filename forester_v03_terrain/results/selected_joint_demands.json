@@ -1,0 +1,706 @@
+{
+  "source_sha256": "6c14b4d79a5567977b7f63859f5502235c880a115cfd1234ceb865263ba12702",
+  "source_file": "results/selected_trajectories.json",
+  "scope": "Extrema of saved selected full sampled paths; ideal unloaded illustration excluded.",
+  "moment_budgets_Nm": {
+    "shoulder": 200000,
+    "elbow": 120000,
+    "wrist": 40000,
+    "hip": 300000,
+    "knee": 300000,
+    "ankle": 150000
+  },
+  "transmitted_grip_resultant_budget_N": 60000,
+  "normal_clamp_actuator_limit_N": null,
+  "cases": [
+    {
+      "scenario_id": "X_+0",
+      "maxima": {
+        "shoulder_moment_Nm": {
+          "value": 89100.58478764963,
+          "side": "left_upper",
+          "pose": "placement",
+          "load_case": "cg_1_feed_1"
+        },
+        "elbow_moment_Nm": {
+          "value": 71200.41693853238,
+          "side": "left_upper",
+          "pose": "rotate_0.83333",
+          "load_case": "cg_1_feed_-1"
+        },
+        "wrist_moment_Nm": {
+          "value": 24083.87364395922,
+          "side": "left_upper",
+          "pose": "rotate_0.83333",
+          "load_case": "cg_1_feed_-1"
+        },
+        "reaction_norm_N": {
+          "value": 24879.650272006438,
+          "side": "left_upper",
+          "pose": "rotate_0.86667",
+          "load_case": "cg_1_feed_-1"
+        },
+        "minimum_clamp_normal_for_mu_N": {
+          "value": 57340.21215281247,
+          "side": "left_upper",
+          "pose": "capture",
+          "load_case": "cg_0_feed_-1"
+        },
+        "hip_moment_Nm": {
+          "value": 166289.1090947809,
+          "side": "right",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_-1"
+        },
+        "knee_moment_Nm": {
+          "value": 139896.88721771474,
+          "side": "left",
+          "pose": "crown_contact",
+          "load_case": "cg_1_feed_-1"
+        },
+        "ankle_moment_Nm": {
+          "value": 7653.516034029393,
+          "side": "left",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_1"
+        }
+      }
+    },
+    {
+      "scenario_id": "X_+3",
+      "maxima": {
+        "shoulder_moment_Nm": {
+          "value": 80057.46477415235,
+          "side": "left_upper",
+          "pose": "placement",
+          "load_case": "cg_1_feed_1"
+        },
+        "elbow_moment_Nm": {
+          "value": 71374.86119651166,
+          "side": "left_upper",
+          "pose": "rotate_0.83333",
+          "load_case": "cg_1_feed_-1"
+        },
+        "wrist_moment_Nm": {
+          "value": 24124.87960787199,
+          "side": "left_upper",
+          "pose": "rotate_0.83333",
+          "load_case": "cg_1_feed_-1"
+        },
+        "reaction_norm_N": {
+          "value": 24879.650272006438,
+          "side": "left_upper",
+          "pose": "rotate_0.86667",
+          "load_case": "cg_1_feed_-1"
+        },
+        "minimum_clamp_normal_for_mu_N": {
+          "value": 57340.2121528125,
+          "side": "right_lower",
+          "pose": "capture",
+          "load_case": "cg_1_feed_1"
+        },
+        "hip_moment_Nm": {
+          "value": 165590.1584105789,
+          "side": "right",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_-1"
+        },
+        "knee_moment_Nm": {
+          "value": 143202.73140001722,
+          "side": "left",
+          "pose": "crown_contact",
+          "load_case": "cg_1_feed_-1"
+        },
+        "ankle_moment_Nm": {
+          "value": 15580.301660586672,
+          "side": "left",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_1"
+        }
+      }
+    },
+    {
+      "scenario_id": "X_+5",
+      "maxima": {
+        "shoulder_moment_Nm": {
+          "value": 74776.83634518133,
+          "side": "left_upper",
+          "pose": "placement",
+          "load_case": "cg_1_feed_1"
+        },
+        "elbow_moment_Nm": {
+          "value": 71429.92561799401,
+          "side": "left_upper",
+          "pose": "rotate_0.80000",
+          "load_case": "cg_1_feed_-1"
+        },
+        "wrist_moment_Nm": {
+          "value": 24134.863860449404,
+          "side": "left_upper",
+          "pose": "rotate_0.80000",
+          "load_case": "cg_1_feed_-1"
+        },
+        "reaction_norm_N": {
+          "value": 24879.650272006438,
+          "side": "left_upper",
+          "pose": "rotate_0.86667",
+          "load_case": "cg_1_feed_-1"
+        },
+        "minimum_clamp_normal_for_mu_N": {
+          "value": 57340.21215281249,
+          "side": "right_lower",
+          "pose": "capture",
+          "load_case": "cg_0_feed_1"
+        },
+        "hip_moment_Nm": {
+          "value": 164780.61601903677,
+          "side": "right",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_-1"
+        },
+        "knee_moment_Nm": {
+          "value": 145078.2880978314,
+          "side": "left",
+          "pose": "crown_contact",
+          "load_case": "cg_1_feed_-1"
+        },
+        "ankle_moment_Nm": {
+          "value": 20903.337787951958,
+          "side": "left",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_1"
+        }
+      }
+    },
+    {
+      "scenario_id": "X_-3",
+      "maxima": {
+        "shoulder_moment_Nm": {
+          "value": 101444.77735956454,
+          "side": "left_upper",
+          "pose": "contact_tilt_6",
+          "load_case": "cg_1_feed_1"
+        },
+        "elbow_moment_Nm": {
+          "value": 71479.11104821089,
+          "side": "left_upper",
+          "pose": "rotate_0.80000",
+          "load_case": "cg_1_feed_-1"
+        },
+        "wrist_moment_Nm": {
+          "value": 24144.600427705278,
+          "side": "left_upper",
+          "pose": "rotate_0.80000",
+          "load_case": "cg_1_feed_-1"
+        },
+        "reaction_norm_N": {
+          "value": 24879.650272006438,
+          "side": "left_upper",
+          "pose": "rotate_0.86667",
+          "load_case": "cg_1_feed_-1"
+        },
+        "minimum_clamp_normal_for_mu_N": {
+          "value": 57340.2121528125,
+          "side": "right_lower",
+          "pose": "capture",
+          "load_case": "cg_1_feed_1"
+        },
+        "hip_moment_Nm": {
+          "value": 141084.88501417465,
+          "side": "right",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_-1"
+        },
+        "knee_moment_Nm": {
+          "value": 119897.3483313123,
+          "side": "left",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_-1"
+        },
+        "ankle_moment_Nm": {
+          "value": 7517.6229543242125,
+          "side": "right",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_-1"
+        }
+      }
+    },
+    {
+      "scenario_id": "X_-5",
+      "maxima": {
+        "shoulder_moment_Nm": {
+          "value": 98101.86170354253,
+          "side": "left_upper",
+          "pose": "placement",
+          "load_case": "cg_1_feed_1"
+        },
+        "elbow_moment_Nm": {
+          "value": 70968.75020372453,
+          "side": "left_upper",
+          "pose": "rotate_0.86667",
+          "load_case": "cg_1_feed_-1"
+        },
+        "wrist_moment_Nm": {
+          "value": 24023.694682397054,
+          "side": "left_upper",
+          "pose": "rotate_0.86667",
+          "load_case": "cg_1_feed_-1"
+        },
+        "reaction_norm_N": {
+          "value": 24879.650272006438,
+          "side": "left_upper",
+          "pose": "rotate_0.86667",
+          "load_case": "cg_1_feed_-1"
+        },
+        "minimum_clamp_normal_for_mu_N": {
+          "value": 57340.21215281249,
+          "side": "right_lower",
+          "pose": "capture",
+          "load_case": "cg_0_feed_1"
+        },
+        "hip_moment_Nm": {
+          "value": 138160.88470752162,
+          "side": "right",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_-1"
+        },
+        "knee_moment_Nm": {
+          "value": 120218.70429582692,
+          "side": "left",
+          "pose": "horizontal",
+          "load_case": "cg_1_feed_-1"
+        },
+        "ankle_moment_Nm": {
+          "value": 16799.387096090515,
+          "side": "right",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_-1"
+        }
+      }
+    },
+    {
+      "scenario_id": "X_+10",
+      "maxima": {
+        "shoulder_moment_Nm": {
+          "value": 65357.62370696244,
+          "side": "left_upper",
+          "pose": "placement",
+          "load_case": "cg_1_feed_1"
+        },
+        "elbow_moment_Nm": {
+          "value": 71542.89438972351,
+          "side": "left_upper",
+          "pose": "rotate_0.80000",
+          "load_case": "cg_1_feed_-1"
+        },
+        "wrist_moment_Nm": {
+          "value": 24148.38687321915,
+          "side": "left_upper",
+          "pose": "rotate_0.80000",
+          "load_case": "cg_1_feed_-1"
+        },
+        "reaction_norm_N": {
+          "value": 24879.650272006438,
+          "side": "left_upper",
+          "pose": "rotate_0.86667",
+          "load_case": "cg_1_feed_-1"
+        },
+        "minimum_clamp_normal_for_mu_N": {
+          "value": 57340.21215281248,
+          "side": "left_upper",
+          "pose": "capture",
+          "load_case": "cg_0_feed_-1"
+        },
+        "hip_moment_Nm": {
+          "value": 137936.81001975064,
+          "side": "right",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_-1"
+        },
+        "knee_moment_Nm": {
+          "value": 128883.06466853982,
+          "side": "left",
+          "pose": "crown_contact",
+          "load_case": "cg_1_feed_-1"
+        },
+        "ankle_moment_Nm": {
+          "value": 37498.4342520324,
+          "side": "left",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_1"
+        }
+      }
+    },
+    {
+      "scenario_id": "X_-10",
+      "maxima": {
+        "shoulder_moment_Nm": {
+          "value": 122776.81802802686,
+          "side": "left_upper",
+          "pose": "lower_11",
+          "load_case": "cg_1_feed_1"
+        },
+        "elbow_moment_Nm": {
+          "value": 69304.59535203497,
+          "side": "left_upper",
+          "pose": "lower_3",
+          "load_case": "cg_1_feed_1"
+        },
+        "wrist_moment_Nm": {
+          "value": 23477.305588681305,
+          "side": "left_upper",
+          "pose": "lower_4",
+          "load_case": "cg_1_feed_1"
+        },
+        "reaction_norm_N": {
+          "value": 24879.650272006438,
+          "side": "left_upper",
+          "pose": "rotate_0.86667",
+          "load_case": "cg_1_feed_-1"
+        },
+        "minimum_clamp_normal_for_mu_N": {
+          "value": 57340.21215281248,
+          "side": "left_upper",
+          "pose": "capture",
+          "load_case": "cg_0_feed_-1"
+        },
+        "hip_moment_Nm": {
+          "value": 125240.41544650064,
+          "side": "left",
+          "pose": "placement",
+          "load_case": "cg_1_feed_-1"
+        },
+        "knee_moment_Nm": {
+          "value": 104124.59235363512,
+          "side": "right",
+          "pose": "lower_40",
+          "load_case": "cg_0_feed_-1"
+        },
+        "ankle_moment_Nm": {
+          "value": 27038.918092153905,
+          "side": "right",
+          "pose": "contact_tilt_2",
+          "load_case": "cg_0_feed_-1"
+        }
+      }
+    },
+    {
+      "scenario_id": "Y_+3",
+      "maxima": {
+        "shoulder_moment_Nm": {
+          "value": 97350.05131249876,
+          "side": "left_upper",
+          "pose": "placement",
+          "load_case": "cg_1_feed_1"
+        },
+        "elbow_moment_Nm": {
+          "value": 71240.81154533442,
+          "side": "left_upper",
+          "pose": "rotate_0.80645",
+          "load_case": "cg_1_feed_-1"
+        },
+        "wrist_moment_Nm": {
+          "value": 24094.763298167996,
+          "side": "left_upper",
+          "pose": "rotate_0.80645",
+          "load_case": "cg_1_feed_-1"
+        },
+        "reaction_norm_N": {
+          "value": 24879.650272006438,
+          "side": "left_upper",
+          "pose": "rotate_0.83871",
+          "load_case": "cg_1_feed_-1"
+        },
+        "minimum_clamp_normal_for_mu_N": {
+          "value": 57340.2121528125,
+          "side": "right_lower",
+          "pose": "capture",
+          "load_case": "cg_1_feed_1"
+        },
+        "hip_moment_Nm": {
+          "value": 115974.16712502271,
+          "side": "left",
+          "pose": "horizontal",
+          "load_case": "cg_1_feed_-1"
+        },
+        "knee_moment_Nm": {
+          "value": 99829.87992237615,
+          "side": "left",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_-1"
+        },
+        "ankle_moment_Nm": {
+          "value": 13213.73464288662,
+          "side": "left",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_1"
+        }
+      }
+    },
+    {
+      "scenario_id": "Y_+5",
+      "maxima": {
+        "shoulder_moment_Nm": {
+          "value": 103047.42787062006,
+          "side": "left_upper",
+          "pose": "placement",
+          "load_case": "cg_1_feed_1"
+        },
+        "elbow_moment_Nm": {
+          "value": 71229.2056626339,
+          "side": "left_upper",
+          "pose": "rotate_0.81250",
+          "load_case": "cg_1_feed_-1"
+        },
+        "wrist_moment_Nm": {
+          "value": 24089.321042488602,
+          "side": "left_upper",
+          "pose": "rotate_0.78125",
+          "load_case": "cg_1_feed_-1"
+        },
+        "reaction_norm_N": {
+          "value": 24876.870149033584,
+          "side": "left_upper",
+          "pose": "rotate_0.84375",
+          "load_case": "cg_1_feed_-1"
+        },
+        "minimum_clamp_normal_for_mu_N": {
+          "value": 57340.21215281249,
+          "side": "right_lower",
+          "pose": "capture",
+          "load_case": "cg_0_feed_1"
+        },
+        "hip_moment_Nm": {
+          "value": 124934.44651526325,
+          "side": "left",
+          "pose": "horizontal",
+          "load_case": "cg_1_feed_-1"
+        },
+        "knee_moment_Nm": {
+          "value": 104492.08626327758,
+          "side": "left",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_-1"
+        },
+        "ankle_moment_Nm": {
+          "value": 13509.902406285984,
+          "side": "left",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_1"
+        }
+      }
+    },
+    {
+      "scenario_id": "Y_-3",
+      "maxima": {
+        "shoulder_moment_Nm": {
+          "value": 85417.46504987487,
+          "side": "left_upper",
+          "pose": "contact_tilt_3",
+          "load_case": "cg_1_feed_-1"
+        },
+        "elbow_moment_Nm": {
+          "value": 71385.8387684834,
+          "side": "left_upper",
+          "pose": "rotate_0.86667",
+          "load_case": "cg_1_feed_-1"
+        },
+        "wrist_moment_Nm": {
+          "value": 24124.339612736345,
+          "side": "left_upper",
+          "pose": "rotate_0.86667",
+          "load_case": "cg_1_feed_-1"
+        },
+        "reaction_norm_N": {
+          "value": 24880.358738239607,
+          "side": "left_upper",
+          "pose": "rotate_0.90000",
+          "load_case": "cg_1_feed_-1"
+        },
+        "minimum_clamp_normal_for_mu_N": {
+          "value": 57340.2121528125,
+          "side": "right_lower",
+          "pose": "capture",
+          "load_case": "cg_1_feed_1"
+        },
+        "hip_moment_Nm": {
+          "value": 177647.6255474421,
+          "side": "right",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_-1"
+        },
+        "knee_moment_Nm": {
+          "value": 135960.2627384138,
+          "side": "left",
+          "pose": "crown_contact",
+          "load_case": "cg_1_feed_-1"
+        },
+        "ankle_moment_Nm": {
+          "value": 5963.8785747368265,
+          "side": "right",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_-1"
+        }
+      }
+    },
+    {
+      "scenario_id": "Y_-5",
+      "maxima": {
+        "shoulder_moment_Nm": {
+          "value": 92932.05929046578,
+          "side": "left_upper",
+          "pose": "crown_contact",
+          "load_case": "cg_1_feed_-1"
+        },
+        "elbow_moment_Nm": {
+          "value": 71507.55229831915,
+          "side": "left_upper",
+          "pose": "rotate_0.86207",
+          "load_case": "cg_1_feed_-1"
+        },
+        "wrist_moment_Nm": {
+          "value": 24147.01237083358,
+          "side": "left_upper",
+          "pose": "rotate_0.86207",
+          "load_case": "cg_1_feed_-1"
+        },
+        "reaction_norm_N": {
+          "value": 24880.742401512794,
+          "side": "left_upper",
+          "pose": "placement",
+          "load_case": "cg_1_feed_-1"
+        },
+        "minimum_clamp_normal_for_mu_N": {
+          "value": 57340.21215281249,
+          "side": "right_lower",
+          "pose": "capture",
+          "load_case": "cg_0_feed_1"
+        },
+        "hip_moment_Nm": {
+          "value": 184915.0843267934,
+          "side": "right",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_-1"
+        },
+        "knee_moment_Nm": {
+          "value": 132324.48982691934,
+          "side": "left",
+          "pose": "placement",
+          "load_case": "cg_1_feed_-1"
+        },
+        "ankle_moment_Nm": {
+          "value": 6504.789814474491,
+          "side": "right",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_-1"
+        }
+      }
+    },
+    {
+      "scenario_id": "Y_+10",
+      "maxima": {
+        "shoulder_moment_Nm": {
+          "value": 117651.4369914857,
+          "side": "left_upper",
+          "pose": "placement",
+          "load_case": "cg_1_feed_1"
+        },
+        "elbow_moment_Nm": {
+          "value": 71188.20228866613,
+          "side": "left_upper",
+          "pose": "rotate_0.76471",
+          "load_case": "cg_1_feed_-1"
+        },
+        "wrist_moment_Nm": {
+          "value": 24082.12634841668,
+          "side": "left_upper",
+          "pose": "rotate_0.76471",
+          "load_case": "cg_1_feed_-1"
+        },
+        "reaction_norm_N": {
+          "value": 24879.9050833692,
+          "side": "left_upper",
+          "pose": "rotate_0.79412",
+          "load_case": "cg_1_feed_-1"
+        },
+        "minimum_clamp_normal_for_mu_N": {
+          "value": 57340.21215281248,
+          "side": "left_upper",
+          "pose": "capture",
+          "load_case": "cg_0_feed_-1"
+        },
+        "hip_moment_Nm": {
+          "value": 150023.55947728868,
+          "side": "left",
+          "pose": "rotate_0.97059",
+          "load_case": "cg_1_feed_-1"
+        },
+        "knee_moment_Nm": {
+          "value": 118323.18436089196,
+          "side": "left",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_-1"
+        },
+        "ankle_moment_Nm": {
+          "value": 15173.601638120512,
+          "side": "left",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_1"
+        }
+      }
+    },
+    {
+      "scenario_id": "Y_-10",
+      "maxima": {
+        "shoulder_moment_Nm": {
+          "value": 102705.79968185442,
+          "side": "left_upper",
+          "pose": "contact_tilt_9",
+          "load_case": "cg_1_feed_-1"
+        },
+        "elbow_moment_Nm": {
+          "value": 71156.44612072443,
+          "side": "left_upper",
+          "pose": "rotate_0.96296",
+          "load_case": "cg_1_feed_-1"
+        },
+        "wrist_moment_Nm": {
+          "value": 24068.39088701947,
+          "side": "left_upper",
+          "pose": "rotate_0.96296",
+          "load_case": "cg_1_feed_-1"
+        },
+        "reaction_norm_N": {
+          "value": 24880.663703510923,
+          "side": "left_upper",
+          "pose": "contact_tilt_2",
+          "load_case": "cg_1_feed_-1"
+        },
+        "minimum_clamp_normal_for_mu_N": {
+          "value": 57340.21215281248,
+          "side": "left_upper",
+          "pose": "capture",
+          "load_case": "cg_0_feed_-1"
+        },
+        "hip_moment_Nm": {
+          "value": 192522.4513651901,
+          "side": "right",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_-1"
+        },
+        "knee_moment_Nm": {
+          "value": 102777.01124463353,
+          "side": "left",
+          "pose": "placement",
+          "load_case": "cg_1_feed_-1"
+        },
+        "ankle_moment_Nm": {
+          "value": 11141.553632723828,
+          "side": "right",
+          "pose": "capture",
+          "load_case": "capture_cut_Y_-1"
+        }
+      }
+    }
+  ]
+}

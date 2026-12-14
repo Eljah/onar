@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-14",
+  "build_method": "Java Compiler API invoked by java analysis/Build.java; no Maven invocation",
+  "compiler_runtime": "OpenJDK 21.0.13.1",
+  "java_target": 17,
+  "classfile_major_version": 61,
+  "class_count": 26,
+  "all_classfiles_major_61": true,
+  "java17_runtime_execution_performed": false,
+  "maven_executed": false,
+  "build_command": "java analysis/Build.java analysis/src analysis/target/forester-terrain-0.3.0.jar",
+  "main_class": "TerrainAnalysis",
+  "jar_sha256": "8cf9f33d60cff1234e458f6a1caa66605728b4627e75acc483624efa5b90846c",
+  "source_sha256": {
+    "analysis/src/ContactFoundation.java": "c9e8595dc3a642fd3050e854c597300958c8a564488492b1fd5633fcf380eb33",
+    "analysis/src/ForesterAnalysis.java": "c18312b0b63a505bd7ab87ffe91943f1836f692b3c66aa41a107d004460abd72",
+    "analysis/src/TerrainAnalysis.java": "d90ff9c5d5f86f3540ddab6b6e921e8e6dbbd71dec6bc94e86b5ca37b3a748f7"
+  },
+  "build_helper_sha256": "9b0939e67e5b10710df8aecd61b5529865cfa80aa0d3fe52a0e4ca3a64aaafc8",
+  "base_spec_sha256": "aebe4e6afeab686f76e41979baea80f44e61c1272ab8d27c92d8e6b631b0acce",
+  "terrain_spec_sha256": "fb9c8d942fb07354924a16ffb434a00d54263f7569b90d9db9126ae4d5750992",
+  "control": {
+    "commands": [
+      "java -cp analysis/target/classes TerrainAnalysis base_machine_spec.json terrain_spec.json analysis/check_classes checks",
+      "java -jar analysis/target/forester-terrain-0.3.0.jar base_machine_spec.json terrain_spec.json analysis/check_jar checks"
+    ],
+    "compiled_classes_and_jar_byte_identical": true,
+    "control_probe_sha256": "d7299e74b626096a723251c4d6742764a1d8712f1000b5c5558253289bfaab7d",
+    "max_peak_pressure_kPa": 50.108155597728995,
+    "minimum_stability_ratio": 6.832210815926064,
+    "matches_saved_baseline_numeric_values": true,
+    "ground_force_max_residual_N": 2.9103830456733704e-11,
+    "ground_moment_max_residual_Nm": 5.5412042317503864e-11,
+    "max_required_clamp_normal_N": 57340.21215281247,
+    "scope": "One selected flat-ground full sampled trajectory, no optimization grid rerun"
+  },
+  "csv_key_repair": {
+    "field": "min_stability_ratio",
+    "rows": 4095,
+    "all_rows_nonempty": true,
+    "mechanical_search_repeated": false
+  },
+  "saved_outputs_sha256": {
+    "baseline_summary.json": "2798b52f0031241e1501da9155f68954fb081a410691e11cc02f32a0469c4c2d",
+    "flat_model_and_stance_comparison.json": "d2c1f76059a34fbebb01712d30821313b4fb60ccbfdbf4e2216c748f09fa943c",
+    "mass_envelope.json": "4e1809712677dc9d5874a53f6b150cfd93845df55ccbbec4a59cae3e576ef720",
+    "mass_envelope.csv": "4fe312eefca718ccb0c2f0c5c5e7900ef09ddec9eb4602ee900cf8ac2a3cf055",
+    "selected_poses.json": "1dc4ba64fbfba50afddea66bceffb50d33e9192c734b0a3cbf65a621c2a06e86",
+    "search_candidates.csv": "90cdecbe339b9e34bf6ed45287a82b68852a8b3c775aa5f67c8fab1892d2f65b",
+    "numeric_checks.json": "62ec8833b26284665087b38e3234099f947b7f85bb1576ef59be8a1de1e08aae"
+  },
+  "editorial_metadata_update": "Clamp requirement derived analytically and appended to saved baseline/mass JSON and mass CSV. Numerical optimization results, inputs and selected_poses unchanged. JSON whitespace may differ from fresh executable output.",
+  "limitations": "Bytecode target checked; execution used JDK21. No Maven or separate Java17 runtime test performed. Numerical equality does not establish physical validity."
+}

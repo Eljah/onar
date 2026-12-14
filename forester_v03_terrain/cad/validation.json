@@ -1,0 +1,108 @@
+{
+  "terrain_spec_sha256": "fb9c8d942fb07354924a16ffb434a00d54263f7569b90d9db9126ae4d5750992",
+  "input_sha256": "aebe4e6afeab686f76e41979baea80f44e61c1272ab8d27c92d8e6b631b0acce",
+  "pose_source_sha256": "1dc4ba64fbfba50afddea66bceffb50d33e9192c734b0a3cbf65a621c2a06e86",
+  "coordinates_source": "results/selected_poses.json",
+  "units": "STEP and BREP: mm; mesh JSON: m",
+  "outriggers": false,
+  "poses": {
+    "X_+0__capture": {
+      "valid": true,
+      "components": 201,
+      "solids": 201,
+      "triangles": 21372,
+      "robot_bounds_m": {
+        "xmin": -2.7481351504838827,
+        "xmax": 3.0,
+        "ymin": -2.5405577443154432,
+        "ymax": 2.1246539959656934,
+        "zmin": 0.0,
+        "zmax": 7.13
+      }
+    },
+    "X_+0__placement": {
+      "valid": true,
+      "components": 200,
+      "solids": 200,
+      "triangles": 21480,
+      "robot_bounds_m": {
+        "xmin": -2.7481351504838827,
+        "xmax": 3.0,
+        "ymin": -2.366577117960676,
+        "ymax": 2.4247227152003763,
+        "zmin": 0.0,
+        "zmax": 5.749756634002887
+      }
+    },
+    "X_+3__capture": {
+      "valid": true,
+      "components": 201,
+      "solids": 201,
+      "triangles": 21372,
+      "robot_bounds_m": {
+        "xmin": -2.7481351504838827,
+        "xmax": 2.800903465966381,
+        "ymin": -2.549991913845197,
+        "ymax": 2.230624518668055,
+        "zmin": 0.0,
+        "zmax": 7.134411526826357
+      }
+    },
+    "X_+3__placement": {
+      "valid": true,
+      "components": 200,
+      "solids": 200,
+      "triangles": 21480,
+      "robot_bounds_m": {
+        "xmin": -2.7481351504838827,
+        "xmax": 2.7173858362881034,
+        "ymin": -2.5044126472173436,
+        "ymax": 2.5414821911080208,
+        "zmin": 0.0,
+        "zmax": 5.765382941268547
+      }
+    },
+    "X_+5__capture": {
+      "valid": true,
+      "components": 201,
+      "solids": 201,
+      "triangles": 21372,
+      "robot_bounds_m": {
+        "xmin": -2.7481351504838827,
+        "xmax": 2.801199943830172,
+        "ymin": -2.5447479197131657,
+        "ymax": 2.288625888170981,
+        "zmin": 0.0,
+        "zmax": 7.127126917310004
+      }
+    },
+    "X_+5__placement": {
+      "valid": true,
+      "components": 200,
+      "solids": 200,
+      "triangles": 21480,
+      "robot_bounds_m": {
+        "xmin": -2.7481351504838827,
+        "xmax": 2.529358989162646,
+        "ymin": -2.576126487140512,
+        "ymax": 2.6038873129662328,
+        "zmin": 0.0,
+        "zmax": 5.773951666819709
+      }
+    },
+    "X_+10__capture": {
+      "valid": true,
+      "components": 201,
+      "solids": 201,
+      "triangles": 21372,
+      "robot_bounds_m": {
+        "xmin": -2.7481351504838827,
+        "xmax": 2.800868634599948,
+        "ymin": -2.4824638711544424,
+        "ymax": 2.3980339081889452,
+        "zmin": 0.0,
+        "zmax": 7.073208548905318
+      }
+    }
+  }
+}

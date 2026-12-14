@@ -1,0 +1,485 @@
+{
+  "project": "FORESTER-10",
+  "revision": "0.2.0",
+  "date": "2026-12-14",
+  "input_sha256": "aebe4e6afeab686f76e41979baea80f44e61c1272ab8d27c92d8e6b631b0acce",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 4242,
+      "sha256": "4fe9e28e5c6e13650ce5321a9836ea0659f765b4fe21d13bc145a4c974817c2a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8443,
+      "sha256": "26caa213a1810e5e76865d05be548c3558cd8a8120ceac9e33f49a0b56782a9e"
+    },
+    {
+      "path": "analysis/BuildJar.java",
+      "bytes": 2382,
+      "sha256": "87e9cf66866ae0a85f0f9dbdb823b4e8d96d10e7bc88b6f8508c7076f0f8b5e8"
+    },
+    {
+      "path": "analysis/Compile.java",
+      "bytes": 682,
+      "sha256": "8e67b093ec879b5e236aa7138788c7ea1882204caf5adb0638746907196de0d7"
+    },
+    {
+      "path": "analysis/METHOD_RU.md",
+      "bytes": 27522,
+      "sha256": "a427e524ab5f1c16b23f46ae0e992cb8360331a88f5bac4e93272a5289dd9d8d"
+    },
+    {
+      "path": "analysis/README.md",
+      "bytes": 3860,
+      "sha256": "d933d784d6a9a1193a242dfab30652f81b416cdab710f5b6e39b9e7cebb323b9"
+    },
+    {
+      "path": "analysis/build_validation.json",
+      "bytes": 3554,
+      "sha256": "3563a34a851ff58d814248065d465b3fe8f411d8c53c28b5fcf4ebdfa82b998b"
+    },
+    {
+      "path": "analysis/plot_results.py",
+      "bytes": 7803,
+      "sha256": "a8a13fa8fcd1a6e68a4d7ec69352caa5b646db9d60e2b2a1be7176d409c387f4"
+    },
+    {
+      "path": "analysis/pom.xml",
+      "bytes": 1045,
+      "sha256": "773b3c71ca5db8fbb28e4e201825782365043014f91c48b60e9dfe1f3efa9db7"
+    },
+    {
+      "path": "analysis/src/ForesterAnalysis.java",
+      "bytes": 54176,
+      "sha256": "c18312b0b63a505bd7ab87ffe91943f1836f692b3c66aa41a107d004460abd72"
+    },
+    {
+      "path": "analysis/target/forester-mechanics-0.2.0.jar",
+      "bytes": 37528,
+      "sha256": "bd668b81864a931bbc7a9730d2aa7a2cba0584d50593cfea18f111b3e870b02b"
+    },
+    {
+      "path": "cad/README_CAD.md",
+      "bytes": 11030,
+      "sha256": "58f093ac239512f73951c5c8787e4b82e8d937ab92e55d93087ebba74412e324"
+    },
+    {
+      "path": "cad/build_cad.py",
+      "bytes": 21583,
+      "sha256": "6a0717fa5a15cd77ca2079f128ee18e4cbcd69c7b42a03059a9778c8432b3278"
+    },
+    {
+      "path": "cad/dual_saws_layout.png",
+      "bytes": 302513,
+      "sha256": "ed80611465ec66421e3491628f5b7e29d0ac372103a0f2f361e91987eca8e97d"
+    },
+    {
+      "path": "cad/forester_10m_front.png",
+      "bytes": 70684,
+      "sha256": "f5908d5161bc47733c4528bb01e8b45cb208891335eeb665190f1ce418e186b6"
+    },
+    {
+      "path": "cad/forester_10m_isometric.png",
+      "bytes": 114599,
+      "sha256": "58a9d6fb568d77dbdcfe0f9d2830bf008fdd0e86268f203ac8e07f91dc2bae15"
+    },
+    {
+      "path": "cad/forester_10m_side.png",
+      "bytes": 76553,
+      "sha256": "255d4acb25bff857b10c6b2682cdd9ef30ed57553a221f7c09a7e927f74ecaa9"
+    },
+    {
+      "path": "cad/forester_10m_v02.FCStd",
+      "bytes": 216179,
+      "sha256": "d44bb9e47555c156f89ed74a74f26990db59c155a3f54144b4ed30d3f7d66d31"
+    },
+    {
+      "path": "cad/forester_10m_v02.glb",
+      "bytes": 1047248,
+      "sha256": "25fac5b7fcd000176b6745690b2997e0e60629a74adc65720f1e5067c685c93a"
+    },
+    {
+      "path": "cad/forester_10m_v02.step",
+      "bytes": 4105430,
+      "sha256": "b5ef72283a7d3cb07adcee7a6299f47f90861d23d9f3d8f89993e562ed24a308"
+    },
+    {
+      "path": "cad/forester_10m_v02.stl",
+      "bytes": 710284,
+      "sha256": "aa9530055903f80b66f9b821001900c36185c4e9c418fef4709ed5f4a3d114c0"
+    },
+    {
+      "path": "cad/freecad_validation.json",
+      "bytes": 254,
+      "sha256": "342e3a8a510d1d49d746e419a500054a8a2d7a31acc8f7e777d6c4ee0a9739ef"
+    },
+    {
+      "path": "cad/import_into_freecad.py",
+      "bytes": 949,
+      "sha256": "c191f5f9402d1e7e1e8ba645ab3b726cf8c5561197f42b35e59411ca69ff013d"
+    },
+    {
+      "path": "cad/mesh_capture.json",
+      "bytes": 869324,
+      "sha256": "1aa371f822756a31fe39a8324e743b107a1a055a125bc4550d7d6b98793ae295"
+    },
+    {
+      "path": "cad/mesh_crown_contact.json",
+      "bytes": 873577,
+      "sha256": "74dd9b5dc3721e588e5bcfa2e48984476038f85ed9403ce782e8a57fa49fa349"
+    },
+    {
+      "path": "cad/mesh_felling.json",
+      "bytes": 801207,
+      "sha256": "d9456f7d9c6886a0dcbb57f2e6114af17fb4fd1b19ece886c73152d55a880005"
+    },
+    {
+      "path": "cad/mesh_horizontal.json",
+      "bytes": 873805,
+      "sha256": "787635f8a3b9b4bdbec5db5ad4a6b881157e1ee890ce1a748271282882253dea"
+    },
+    {
+      "path": "cad/mesh_neutral.json",
+      "bytes": 619716,
+      "sha256": "98fe1948237e18c4a2893db6516e5363cd09af7f00b5282b5aa7b99393903e4f"
+    },
+    {
+      "path": "cad/mesh_placement.json",
+      "bytes": 894169,
+      "sha256": "4067b679ff72263b5d3367e5900e58c8062d479403f52898666e190fc42cf2fe"
+    },
+    {
+      "path": "cad/mesh_release.json",
+      "bytes": 894165,
+      "sha256": "b0076fb0ce631963ccb7b357ef5c964b2fc5780a1e11a8a209f6339920bfa23f"
+    },
+    {
+      "path": "cad/mesh_small_capture.json",
+      "bytes": 892728,
+      "sha256": "1facd361b53b1a395364ef5277ab2f52568afe57d55ba99b08fe93cd45e8700b"
+    },
+    {
+      "path": "cad/mesh_small_placement.json",
+      "bytes": 918043,
+      "sha256": "ec2454c36b7df694e91d50dd8ec67f2a514915f8c1b718162357d17cef8b50fe"
+    },
+    {
+      "path": "cad/mesh_tilt45.json",
+      "bytes": 895911,
+      "sha256": "7f664b24783569479de017236e77eb1f6369d54f0231da316ba96322c620108d"
+    },
+    {
+      "path": "cad/plot_saw_layout.py",
+      "bytes": 3178,
+      "sha256": "0f7fd53a7eec3a91483f3c490e6f94e905f0264f7966df668a9346f28b35906b"
+    },
+    {
+      "path": "cad/pose_capture.png",
+      "bytes": 72719,
+      "sha256": "52317639931844371ad0a39bb9bd04d9f925666bfe9fb18905238f731cd1fb52"
+    },
+    {
+      "path": "cad/pose_capture.step",
+      "bytes": 4292156,
+      "sha256": "0bcd5306bc2eb02a2589572bf8bfc4de2a2f633b0da0b2a92b0b5de3dfa2856f"
+    },
+    {
+      "path": "cad/pose_crown_contact.png",
+      "bytes": 90484,
+      "sha256": "7f7c5a7a348d1fa242a2532817003092e56681509e75568dd8cb38d8a835be20"
+    },
+    {
+      "path": "cad/pose_crown_contact.step",
+      "bytes": 4315585,
+      "sha256": "55e4c9669556b4c9a6d900f22bfdba6599340ed74a8a29a15afc52f1b7f70295"
+    },
+    {
+      "path": "cad/pose_felling.png",
+      "bytes": 68124,
+      "sha256": "70356011f79d301a933de77561aad91f7d9d05cfeb1fe352cdad78166ff19b9f"
+    },
+    {
+      "path": "cad/pose_felling.step",
+      "bytes": 4179292,
+      "sha256": "4bf08366c5a92b71cdd1da6c904fb37afe26b964040554971d5fe33575a68d15"
+    },
+    {
+      "path": "cad/pose_horizontal.png",
+      "bytes": 87881,
+      "sha256": "7c4a4ea2f35c16f60c3b67a77446e42e7aa8df01972013288f40a028adfe624a"
+    },
+    {
+      "path": "cad/pose_horizontal.step",
+      "bytes": 4316489,
+      "sha256": "94c899d3fcc4e913625abd98b52b63183cd9e2fe09f9cbb684797d9c9ece0614"
+    },
+    {
+      "path": "cad/pose_neutral.png",
+      "bytes": 114599,
+      "sha256": "58a9d6fb568d77dbdcfe0f9d2830bf008fdd0e86268f203ac8e07f91dc2bae15"
+    },
+    {
+      "path": "cad/pose_neutral.step",
+      "bytes": 4105304,
+      "sha256": "ef95838af46e89175448f15d17a64264ab85e37d55aabbe92d0a7c649c30dbad"
+    },
+    {
+      "path": "cad/pose_placement.png",
+      "bytes": 92006,
+      "sha256": "f42d5a899cb12bc02016ecb5c122d8fdb47e49b438e3bce941d63850527e9010"
+    },
+    {
+      "path": "cad/pose_placement.step",
+      "bytes": 4337758,
+      "sha256": "e09df0800dd14221dfe4b3f2ced0a2bbf944c571826d3007c174c8ffb5923d41"
+    },
+    {
+      "path": "cad/pose_placement_detail.png",
+      "bytes": 111970,
+      "sha256": "4c5ceab319573f8f52e867befb2e6e7986a1f82455ac9ae2683e120dd1d7b651"
+    },
+    {
+      "path": "cad/pose_release.png",
+      "bytes": 93148,
+      "sha256": "954aec50adabccf6038515bf827f4a8b09f0d74784758c8a0e20675352fb6f98"
+    },
+    {
+      "path": "cad/pose_release.step",
+      "bytes": 4337746,
+      "sha256": "723595ffe5f26ce2050ad5dd19d9c8c2f34f158b272beb48c884a494ed36dd58"
+    },
+    {
+      "path": "cad/pose_small_capture.png",
+      "bytes": 101004,
+      "sha256": "4da376c71707652c9f0f7eda6d4ff80f519df1527c056b6c65b1ce1038708e2a"
+    },
+    {
+      "path": "cad/pose_small_capture.step",
+      "bytes": 4279127,
+      "sha256": "90e25996d74f31e600fd2842cbd095af2eb423a944191c0502ce708a35954b18"
+    },
+    {
+      "path": "cad/pose_small_placement.png",
+      "bytes": 108312,
+      "sha256": "d8f99b60c02d3d4307f239386901b7c3d86c59c0fb18b18d3b11abd4a6fa6eba"
+    },
+    {
+      "path": "cad/pose_small_placement.step",
+      "bytes": 4320069,
+      "sha256": "7474e959d22eac884e9fea18a2cf2711e8806b75182a041c8c6a35ffd2d35c80"
+    },
+    {
+      "path": "cad/pose_tilt45.png",
+      "bytes": 78209,
+      "sha256": "5a9f53ee447a8ff3dbff9178ba55fc5dd2304c9a3bc060b65152f6ab2804d3f4"
+    },
+    {
+      "path": "cad/pose_tilt45.step",
+      "bytes": 4336190,
+      "sha256": "da7d57030a07eb2332149605488d1d9b9e163216221dee87203db22c4ca1931e"
+    },
+    {
+      "path": "cad/render_zbuffer.py",
+      "bytes": 8037,
+      "sha256": "6440d82be445d99e2be1bf670d2f9f052545e1c7859b5e8f81cb30d25600a3ca"
+    },
+    {
+      "path": "cad/review_cad.py",
+      "bytes": 4849,
+      "sha256": "bfae7fa2458672dfa16096180f26ac608de6407f89fb6e7e2549e78c6b56cab2"
+    },
+    {
+      "path": "cad/rhs_steel_mass.csv",
+      "bytes": 1567,
+      "sha256": "ede14a509f9edce4675d0304993b6c8e25a38fe11f1edfa44e793b8e56469b06"
+    },
+    {
+      "path": "cad/selected_geometry_review.json",
+      "bytes": 5471,
+      "sha256": "45832c34479b4f097a460d4126af290e5cd97e7f73ada6190979996b71ce8360"
+    },
+    {
+      "path": "cad/stage_A_skeleton.png",
+      "bytes": 83289,
+      "sha256": "0fc9c511eeb0e7056252254a8bb8d6ef2021219cda4a2bc8e1dd6c345a3652dd"
+    },
+    {
+      "path": "cad/stage_A_skeleton.step",
+      "bytes": 741472,
+      "sha256": "3e37c1d6b81a6423066e3d8dd854d8dacac680432e28fa846d6d249251df83f6"
+    },
+    {
+      "path": "cad/validation.json",
+      "bytes": 3666,
+      "sha256": "60415bf5a92be62b59535febbcb491d84732c60e9f8b289fde935d146cbd246d"
+    },
+    {
+      "path": "cad/verify_freecad.py",
+      "bytes": 760,
+      "sha256": "7247ead8f29341cf54e4a92ddd8d66da33dfb4354f3f458dc12f393811e16443"
+    },
+    {
+      "path": "control_concept_ru.md",
+      "bytes": 4446,
+      "sha256": "d052380dff629d3983c22d90c5a660ef021c1b064a08d423a038679d0f66c6ab"
+    },
+    {
+      "path": "design_spec.json",
+      "bytes": 5902,
+      "sha256": "aebe4e6afeab686f76e41979baea80f44e61c1272ab8d27c92d8e6b631b0acce"
+    },
+    {
+      "path": "provenance.json",
+      "bytes": 717,
+      "sha256": "3a1c0e9a1070aa2abec9d87188e250a8f7c04358e5d22695541e5a18643df0d1"
+    },
+    {
+      "path": "report/build_report.py",
+      "bytes": 55527,
+      "sha256": "93c758e587e1c44a663c98dcac7c4e33bda795c9ae1211fd300950e9715113cc"
+    },
+    {
+      "path": "report/figures/pressure_cycle.png",
+      "bytes": 48667,
+      "sha256": "a5738f616c9b79de5995f77110fb64836168c1b760cca6d7842fca04d7987947"
+    },
+    {
+      "path": "report/forester_10m_v02_report.pdf",
+      "bytes": 777196,
+      "sha256": "a1d230370b903bfcb04a031876bd73e6d7bd47e3022960719bcbca136c9a1c5b"
+    },
+    {
+      "path": "report/plot_policy.py",
+      "bytes": 2581,
+      "sha256": "b9cd3fe2d29d40fa793d6ea7c7ec9e32383cdb96af3ced81280c2973adb6c2fd"
+    },
+    {
+      "path": "report/report_validation.json",
+      "bytes": 3442,
+      "sha256": "519f5aaae364850750dd9ec0621e9c31a0c03083739257e3a20ddf27e0fcd454"
+    },
+    {
+      "path": "results/cad_poses.json",
+      "bytes": 63151,
+      "sha256": "c4d1d981f28de1bbdfdf61d564ac92d79a418cac7f3067093c0f96f039cd5e51"
+    },
+    {
+      "path": "results/felling_cases.json",
+      "bytes": 67017,
+      "sha256": "158418c2943b730203543b59d104553136aff615c8bf1c5a6b443224c37ac3aa"
+    },
+    {
+      "path": "results/mass_policy.png",
+      "bytes": 167934,
+      "sha256": "08768453cadb5536cf553b4611ec791f320dbb47e8621c9cf4026c18dc2cd21e"
+    },
+    {
+      "path": "results/mass_schedule.csv",
+      "bytes": 2994,
+      "sha256": "9a1d3bed768a2910c7d465bcc8f538d4220d099c2165b24b29fcfa76341a81fe"
+    },
+    {
+      "path": "results/numerical_checks.json",
+      "bytes": 851,
+      "sha256": "6073be55f0b09cc21796d8443558621b0c71a2285c43b1c8e5e442fd5aedcec6"
+    },
+    {
+      "path": "results/pose_sweep.csv",
+      "bytes": 165521,
+      "sha256": "2c09c17a4441a0da5192bcfcbbd6ebc8d7185001c615118a49d50d899578f690"
+    },
+    {
+      "path": "results/pose_sweep.json",
+      "bytes": 5032909,
+      "sha256": "b566287c6ee23cf4d0c9c22a28ccc3b9f8ec1b52dada24265571a62fde153f09"
+    },
+    {
+      "path": "results/posture_diagnostics.json",
+      "bytes": 5800,
+      "sha256": "1e50f18d5393206d91897a005539d37094895034952b4047e0e7aaa056bbf89b"
+    },
+    {
+      "path": "results/regional_pine_sizes.csv",
+      "bytes": 663,
+      "sha256": "0f6cd9688c90fe88b509368bf58193ed248abf25bb6cf43980600f2fa61c0b5b"
+    },
+    {
+      "path": "results/sensitivity_cases.json",
+      "bytes": 84146,
+      "sha256": "2d0977b8d74dc421af47f94ecfe51c068d1b34a6c12ce656d316fa5355ab1e33"
+    },
+    {
+      "path": "results/stability_and_ground.png",
+      "bytes": 272232,
+      "sha256": "eec0de00cd1923c4e4b7325d882c92d5a70288861ade3d5a3050eb984a314612"
+    },
+    {
+      "path": "results/stage_summary.csv",
+      "bytes": 551,
+      "sha256": "f1a6c7d239faef313c71d1d37d0d1617039b78e91359268530d5295ae05d52b0"
+    },
+    {
+      "path": "results/stress_cases.json",
+      "bytes": 41142,
+      "sha256": "f522b074339e2d3f60c99fd658896ef80b048c32b78ca2771460266d2d85c33e"
+    },
+    {
+      "path": "results/summary.json",
+      "bytes": 515324,
+      "sha256": "c8dcc3ee107fca7142dec7896ed9eb3ffa7e113e765f41a89e4b944d314f2b4f"
+    },
+    {
+      "path": "results/tree_cases.csv",
+      "bytes": 3619,
+      "sha256": "e7fb93fd4894a94268b8879f05421b237107d42c0577e1dbdd23f81e54c674a4"
+    },
+    {
+      "path": "results/young_capture_cut_cases.json",
+      "bytes": 219509,
+      "sha256": "9eebb6c318092cbe531926fe7d7c6d1b50b95d596a536b03cf68936f10da3174"
+    },
+    {
+      "path": "results/young_tree_screening.png",
+      "bytes": 232166,
+      "sha256": "834a2cf6cd0cc49d68b2d1ade8a004c424fdeba63806f14526fb21d74fbb92e3"
+    },
+    {
+      "path": "run_analysis.cmd",
+      "bytes": 247,
+      "sha256": "7ef7fba59d668df369e7adbdf8ab921ced97bfb88e770788de554001e85c9f3c"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 2420,
+      "sha256": "3dae18237187042211d303cbfd71be8a1806a6b0d8bf3248598a8fe5b8788a06"
+    },
+    {
+      "path": "verification_summary.json",
+      "bytes": 1231,
+      "sha256": "58a218f0d1ed084175e732b5008603c1410d899205a7aa4d1c7868dc7d9c7c64"
+    },
+    {
+      "path": "verify_project.py",
+      "bytes": 6202,
+      "sha256": "c5412d78807cd048eb0122353ebfd0b8bc9f661e7731f7797fddffd778b88f6d"
+    },
+    {
+      "path": "viewer/build_viewer.py",
+      "bytes": 22471,
+      "sha256": "f67822230ef080f96cac8432e5c57fac5fd7ecc3b752ad2d1006117df866ecd0"
+    },
+    {
+      "path": "viewer/forester_10m_v02_viewer.html",
+      "bytes": 10410312,
+      "sha256": "89150e4c6e5efd640ea7c7f41b31217f35e71d53162226e13e0f6430cf4fd9aa"
+    }
+  ],
+  "excluded_reproducible_intermediates": [
+    "report/previews",
+    "__pycache__",
+    "analysis/target/classes",
+    "*.log"
+  ],
+  "note": "Source code, executable JAR, CAD, final report, numerical results and standalone viewer are included. The manifest does not hash itself."
+}

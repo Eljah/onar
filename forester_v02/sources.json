@@ -1,0 +1,39 @@
+[
+  {
+    "id":"S1",
+    "title":"Демаков Ю.П., Шейкина О.В., Шарапов Е.С., Королев А.С. (2025). Алгоритм отбора плюсовых насаждений и деревьев сосны обыкновенной в больших лесных массивах. Лесной вестник, 29(6), 21–39.",
+    "doi":"10.18698/2542-1468-2025-6-21-39",
+    "url":"https://les-vest.mf.bmstu.ru/contents/2025/6/pdf/21-39.pdf#page=1",
+    "checked":"2026-12-14",
+    "used":"Table 3, printed page 24: model stand-mean height and diameter for Mari Trans-Volga pine forest types at 30 and 40 years. Means are not individual upper bounds."
+  },
+  {
+    "id":"S2",
+    "title":"KESLA 16RH, official technical data",
+    "url":"https://kesla.com/en/products/category/product/roller-feed-harvester-heads/16rh/",
+    "checked":"2026-12-14",
+    "used":"445 kg without rotator; 16 kN feeding; 350 mm roller opening; 330 mm tip-to-tip delimbing diameter; 65–80 kW. Concept tool budget 600 kg includes a provisional wrist allowance. Feeding force is not a load rating."
+  },
+  {
+    "id":"S3",
+    "title":"HSE. Chainsaws at work. INDG317(rev2), first published January 2013.",
+    "url":"https://www.hse.gov.uk/pubns/indg317.pdf",
+    "checked":"2026-12-14",
+    "used":"Printed page 13: direction of fall is affected by wind, lean, unequal crown/branch growth, neighbouring trees and rot; auxiliary measures may be needed. Background forestry guidance, not a certification standard for this robot."
+  },
+  {
+    "id":"S4",
+    "title":"Repola J., Heikkinen J., Lindblad J. (2021). Pulpwood green density prediction models and sampling-based calibration. Silva Fennica 55(4), 10539.",
+    "doi":"10.14214/sf.10539",
+    "url":"https://www.silvafennica.fi/article/10539",
+    "checked":"2026-12-14",
+    "used":"Green density varies with season and storage. Pine pulpwood supports the order of magnitude only; the 900 kg/m3 design input is not a measurement of a standing Mari El tree."
+  },
+  {
+    "id":"S5",
+    "title":"Tigercat 5702 Felling Saw, official specifications",
+    "url":"https://tigercat.com/product/5702-felling-saw/",
+    "checked":"2026-12-14",
+    "used":"Industrial example: 1450 mm disc, 585 mm single-cut capacity, complete head 2690 kg. Disc diameter and usable tree-cut diameter are distinct. This concept's two cutters are separate unverified designs."
+  }
+]

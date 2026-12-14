@@ -1,0 +1,150 @@
+{
+  "input_sha256": "aebe4e6afeab686f76e41979baea80f44e61c1272ab8d27c92d8e6b631b0acce",
+  "pose_source_sha256": "c4d1d981f28de1bbdfdf61d564ac92d79a418cac7f3067093c0f96f039cd5e51",
+  "coordinates_source": "results/cad_poses.json",
+  "units": "STEP and BREP: mm; mesh JSON: m",
+  "outriggers": false,
+  "poses": {
+    "neutral": {
+      "valid": true,
+      "components": 192,
+      "solids": 192,
+      "triangles": 14204,
+      "robot_bounds_m": {
+        "xmin": -1.2000000001000002,
+        "xmax": 1.8362798364914834,
+        "ymin": -1.92,
+        "ymax": 1.92,
+        "zmin": 0.0,
+        "zmax": 10.0000000001
+      }
+    },
+    "capture": {
+      "valid": true,
+      "components": 201,
+      "solids": 201,
+      "triangles": 21372,
+      "robot_bounds_m": {
+        "xmin": -2.3958950029561272,
+        "xmax": 3.0,
+        "ymin": -2.5466211591085894,
+        "ymax": 2.2932864519609852,
+        "zmin": 0.0,
+        "zmax": 7.13
+      }
+    },
+    "tilt45": {
+      "valid": true,
+      "components": 200,
+      "solids": 200,
+      "triangles": 21480,
+      "robot_bounds_m": {
+        "xmin": -2.3958950029561272,
+        "xmax": 3.0,
+        "ymin": -3.200735342456922,
+        "ymax": 2.9328167529440927,
+        "zmin": 0.0,
+        "zmax": 6.979655121145939
+      }
+    },
+    "horizontal": {
+      "valid": true,
+      "components": 200,
+      "solids": 200,
+      "triangles": 21480,
+      "robot_bounds_m": {
+        "xmin": -2.3958950029561272,
+        "xmax": 3.0,
+        "ymin": -3.300827980034375,
+        "ymax": 3.3008279800343754,
+        "zmin": 0.0,
+        "zmax": 6.22
+      }
+    },
+    "crown_contact": {
+      "valid": true,
+      "components": 200,
+      "solids": 200,
+      "triangles": 21480,
+      "robot_bounds_m": {
+        "xmin": -2.3958950029561272,
+        "xmax": 3.0,
+        "ymin": -2.8339925215930295,
+        "ymax": 2.83399252159303,
+        "zmin": 0.0,
+        "zmax": 5.96641360313407
+      }
+    },
+    "placement": {
+      "valid": true,
+      "components": 200,
+      "solids": 200,
+      "triangles": 21480,
+      "robot_bounds_m": {
+        "xmin": -2.3958950029561272,
+        "xmax": 3.0,
+        "ymin": -2.308317459573775,
+        "ymax": 2.3875903561039977,
+        "zmin": 0.0,
+        "zmax": 5.96641360313407
+      }
+    },
+    "release": {
+      "valid": true,
+      "components": 200,
+      "solids": 200,
+      "triangles": 21480,
+      "robot_bounds_m": {
+        "xmin": -2.3958950029561272,
+        "xmax": 3.0,
+        "ymin": -2.308317459573775,
+        "ymax": 2.3875903561039977,
+        "zmin": 0.0,
+        "zmax": 5.96641360313407
+      }
+    },
+    "felling": {
+      "valid": true,
+      "components": 201,
+      "solids": 201,
+      "triangles": 20184,
+      "robot_bounds_m": {
+        "xmin": -1.2000000001000002,
+        "xmax": 2.96,
+        "ymin": -1.7,
+        "ymax": 1.92,
+        "zmin": 0.0,
+        "zmax": 10.0000000001
+      }
+    },
+    "small_capture": {
+      "valid": true,
+      "components": 201,
+      "solids": 201,
+      "triangles": 22160,
+      "robot_bounds_m": {
+        "xmin": -2.0853054459762257,
+        "xmax": 3.0,
+        "ymin": -2.542110032219131,
+        "ymax": 2.549301735957452,
+        "zmin": 0.0,
+        "zmax": 7.0864323254214465
+      }
+    },
+    "small_placement": {
+      "valid": true,
+      "components": 200,
+      "solids": 200,
+      "triangles": 22268,
+      "robot_bounds_m": {
+        "xmin": -2.40496374362257,
+        "xmax": 3.0,
+        "ymin": -1.8402427372574834,
+        "ymax": 1.8428088490609227,
+        "zmin": 0.0,
+        "zmax": 5.929477239611953
+      }
+    }
+  },
+  "RHS_steel_total_kg": 6160.000000000006
+}

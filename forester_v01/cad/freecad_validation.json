@@ -1,0 +1,9 @@
+{
+  "object_count": 137,
+  "leaf_shape_objects": 128,
+  "note": "Checks single-solid leaf objects only, excluding duplicate assembly compounds and empty containers.",
+  "all_shapes_valid": true,
+  "solid_count": 128,
+  "max_z_mm": 10000.0,
+  "min_z_mm": 0.0
+}

@@ -1,0 +1,19 @@
+{
+  "project": "FORESTER-10",
+  "revision": "0.3-terrain-study",
+  "date": "2026-12-14",
+  "base_checkpoint_zip_sha256": "2211c6990c9aa4c04b3387cc246aae7ebc28f5d6ead6e409677ab9ae3dc5c33a",
+  "base_machine_spec_sha256": "aebe4e6afeab686f76e41979baea80f44e61c1272ab8d27c92d8e6b631b0acce",
+  "terrain_spec_sha256": "fb9c8d942fb07354924a16ffb434a00d54263f7569b90d9db9126ae4d5750992",
+  "selected_poses_sha256": "1dc4ba64fbfba50afddea66bceffb50d33e9192c734b0a3cbf65a621c2a06e86",
+  "baseline_summary_sha256": "2798b52f0031241e1501da9155f68954fb081a410691e11cc02f32a0469c4c2d",
+  "mass_envelope_sha256": "4e1809712677dc9d5874a53f6b150cfd93845df55ccbbec4a59cae3e576ef720",
+  "report_sha256": "9302f275ca3323bfb830397833eb45788dff5110ea7436128fdf9e78303eb4f0",
+  "v02_retained_without_changes": true,
+  "CAD": "Seven selected static scenes. Six clear under selected-pair checks, one rejected at X+10 deg. Not continuous collision validation.",
+  "calculation": "Java 17 target, JDK21 execution. Maven project included; Maven not run.",
+  "operational_load_rating_established": false,
+  "ground_release_on_slope_validated": false,
+  "clamp_actuator_selected_and_validated": false,
+  "archive_contains": "Unchanged v02 full checkpoint plus v03 source, calculations, selected STEP scenes, meshes, figures and six-page addendum."
+}

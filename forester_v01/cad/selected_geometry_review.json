@@ -1,0 +1,37 @@
+{
+  "scope": "Only RHS material masses and selected static pose BREP collisions. Equipment envelopes are assigned mass. Manufacturing fit, closed-jaw mechanism, cutter sweep, moving hoses and full-body self-collisions are not validated.",
+  "RHS_steel_masses_kg": {
+    "shins": 2450.000000000002,
+    "thighs": 2449.999999999999,
+    "torso": 1049.9999999999966,
+    "outriggers": 1000.0000000000055,
+    "arm_L_upper": 490.00000000000443,
+    "arm_L_fore": 419.9999999999958,
+    "arm_R_upper": 489.99999999999494,
+    "arm_R_fore": 420.0000000000115,
+    "total_RHS_kg": 8770.00000000001
+  },
+  "selected_collisions": {
+    "0": {
+      "unintended_trunk_overlaps": [],
+      "saw_vs_legs_supports_overlaps": []
+    },
+    "45": {
+      "unintended_trunk_overlaps": [],
+      "saw_vs_legs_supports_overlaps": []
+    },
+    "90": {
+      "unintended_trunk_overlaps": [],
+      "saw_vs_legs_supports_overlaps": []
+    }
+  },
+  "target_RHS_budgets_kg": {
+    "shins": 2450,
+    "thighs": 2450,
+    "torso": 1050,
+    "upper_each": 490,
+    "fore_each": 420,
+    "outriggers_total": 1000
+  },
+  "grip_note": "Baseline rollers are tangent to the schematic tree at each grip. Knife radial clearance6mm. Closing jaws are separate envelopes; actual actuation and opening trajectory unresolved."
+}

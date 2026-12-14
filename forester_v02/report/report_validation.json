@@ -1,0 +1,81 @@
+{
+  "report": "report/forester_10m_v02_report.pdf",
+  "report_sha256": "a1d230370b903bfcb04a031876bd73e6d7bd47e3022960719bcbca136c9a1c5b",
+  "report_bytes": 777196,
+  "page_count": 12,
+  "input_sha256": "aebe4e6afeab686f76e41979baea80f44e61c1272ab8d27c92d8e6b631b0acce",
+  "inputs": {
+    "design_spec.json": "aebe4e6afeab686f76e41979baea80f44e61c1272ab8d27c92d8e6b631b0acce",
+    "results/summary.json": "c8dcc3ee107fca7142dec7896ed9eb3ffa7e113e765f41a89e4b944d314f2b4f",
+    "results/cad_poses.json": "c4d1d981f28de1bbdfdf61d564ac92d79a418cac7f3067093c0f96f039cd5e51",
+    "results/pose_sweep.json": "b566287c6ee23cf4d0c9c22a28ccc3b9f8ec1b52dada24265571a62fde153f09",
+    "cad/validation.json": "60415bf5a92be62b59535febbcb491d84732c60e9f8b289fde935d146cbd246d",
+    "cad/selected_geometry_review.json": "45832c34479b4f097a460d4126af290e5cd97e7f73ada6190979996b71ce8360",
+    "sources.json": "3dae18237187042211d303cbfd71be8a1806a6b0d8bf3248598a8fe5b8788a06"
+  },
+  "embedded_figures": {
+    "cad/forester_10m_isometric.png": "58a9d6fb568d77dbdcfe0f9d2830bf008fdd0e86268f203ac8e07f91dc2bae15",
+    "cad/pose_capture.png": "52317639931844371ad0a39bb9bd04d9f925666bfe9fb18905238f731cd1fb52",
+    "cad/pose_placement.png": "f42d5a899cb12bc02016ecb5c122d8fdb47e49b438e3bce941d63850527e9010",
+    "cad/dual_saws_layout.png": "ed80611465ec66421e3491628f5b7e29d0ac372103a0f2f361e91987eca8e97d",
+    "cad/pose_felling.png": "70356011f79d301a933de77561aad91f7d9d05cfeb1fe352cdad78166ff19b9f",
+    "report/figures/pressure_cycle.png": "a5738f616c9b79de5995f77110fb64836168c1b760cca6d7842fca04d7987947"
+  },
+  "layout_review": {
+    "renderer": "PyMuPDF / fitz; 1.25x final previews",
+    "preview_directory": "report/previews",
+    "pages_visually_reviewed_across_final_layout_revisions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "final_changed_plot_page_reviewed": 6,
+    "outside_page_text_spans": [],
+    "replacement_glyph_count": 0,
+    "footer_present_on_all_pages": true,
+    "obsolete_screen_translation_absent": true,
+    "notes": "Таблицы, формулы, CAD-иллюстрации, обложка и источники осмотрены. Подписи последних поз графика разведены. Пустых или дополнительных страниц нет.",
+    "editorial_rebuild_pixel_identical_to_reviewed_pages": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "editorial_rebuild_all_pages_identical": true
+  },
+  "content_scope": {
+    "cad_images_are_actual_model_renders": true,
+    "sources": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5"
+    ],
+    "reported_mass_is_assigned_budget_not_solid_envelope_mass": true,
+    "ground_pressure_limit_is_assigned_not_geotechnically_verified": true,
+    "selected_pose_collision_review_is_not_continuous_motion_proof": true,
+    "directed_felling_not_validated": true,
+    "walking_and_fea_not_validated": true,
+    "crown_contact_requires_retained_ideal_rigid_crown": true,
+    "maven_build_not_claimed_for_preparation_environment": true
+  },
+  "status": "Предварительный инженерный отчёт; проверка оформления и согласованности входного снимка завершена."
+}

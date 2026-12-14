@@ -1,0 +1,36 @@
+{
+  "basis": "Absolute lower bound from total normal force divided by actual contact area; uniform contact is not generally attainable.",
+  "tree_upper_mass_kg": 638.1360077604268,
+  "payload_force_factor": 1.3,
+  "robot_mass_kg": 20000,
+  "normal_force_N_level": 204338.14850696872,
+  "sole_area_m2": 5.28,
+  "mean_pressure_kpa_level": 38.70040691419862,
+  "minimum_area_at_uniform_pressure": [
+    {
+      "soil_limit_kpa": 40,
+      "minimum_area_m2": 5.108453712674218,
+      "available_area_ratio": 1.0335808635987385
+    },
+    {
+      "soil_limit_kpa": 60,
+      "minimum_area_m2": 3.4056358084494787,
+      "available_area_ratio": 1.5503712953981077
+    },
+    {
+      "soil_limit_kpa": 80,
+      "minimum_area_m2": 2.554226856337109,
+      "available_area_ratio": 2.067161727197477
+    },
+    {
+      "soil_limit_kpa": 120,
+      "minimum_area_m2": 1.7028179042247393,
+      "available_area_ratio": 3.1007425907962154
+    }
+  ],
+  "notes": [
+    "The crown multiplier1.30 in tree mass is distinct from the payload-force factor1.30.",
+    "These soil limits are sensitivity inputs, not measured Mari El soil properties.",
+    "Staggering feet cannot increase sole area; it can redistribute pressure and change the support polygon."
+  ]
+}

@@ -1,0 +1,739 @@
+{
+  "scope": "Isolated saw/foot component intersections, not a full optimized robot pose or motion sweep.",
+  "coordinates": "Ground plane Z=0; gravity-up=(-sin(slope),0,cos(slope)); tree remains gravity-vertical.",
+  "cut_point_ground_coordinates_m": [
+    2.6,
+    0,
+    0.42
+  ],
+  "stagger_definition": "right centre X=+s,Y=-1; left centre X=-s,Y=+1",
+  "volume_note": "Sum is a sum over part pairs, not the Boolean-union volume of all interferences.",
+  "cases": [
+    {
+      "slope_X_deg": 0,
+      "stagger_m": -0.6,
+      "saw": "large_right",
+      "saw_center_m": [
+        2.06,
+        0.0,
+        0.42
+      ],
+      "saw_axis": [
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    },
+    {
+      "slope_X_deg": 0,
+      "stagger_m": -0.3,
+      "saw": "large_right",
+      "saw_center_m": [
+        2.06,
+        0.0,
+        0.42
+      ],
+      "saw_axis": [
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    },
+    {
+      "slope_X_deg": 0,
+      "stagger_m": 0,
+      "saw": "large_right",
+      "saw_center_m": [
+        2.06,
+        0.0,
+        0.42
+      ],
+      "saw_axis": [
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    },
+    {
+      "slope_X_deg": 0,
+      "stagger_m": 0.3,
+      "saw": "large_right",
+      "saw_center_m": [
+        2.06,
+        0.0,
+        0.42
+      ],
+      "saw_axis": [
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    },
+    {
+      "slope_X_deg": 0,
+      "stagger_m": 0.6,
+      "saw": "large_right",
+      "saw_center_m": [
+        2.06,
+        0.0,
+        0.42
+      ],
+      "saw_axis": [
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    },
+    {
+      "slope_X_deg": 0,
+      "stagger_m": -0.6,
+      "saw": "small_left",
+      "saw_center_m": [
+        2.3000000000000003,
+        0.0,
+        0.42
+      ],
+      "saw_axis": [
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    },
+    {
+      "slope_X_deg": 0,
+      "stagger_m": -0.3,
+      "saw": "small_left",
+      "saw_center_m": [
+        2.3000000000000003,
+        0.0,
+        0.42
+      ],
+      "saw_axis": [
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    },
+    {
+      "slope_X_deg": 0,
+      "stagger_m": 0,
+      "saw": "small_left",
+      "saw_center_m": [
+        2.3000000000000003,
+        0.0,
+        0.42
+      ],
+      "saw_axis": [
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    },
+    {
+      "slope_X_deg": 0,
+      "stagger_m": 0.3,
+      "saw": "small_left",
+      "saw_center_m": [
+        2.3000000000000003,
+        0.0,
+        0.42
+      ],
+      "saw_axis": [
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    },
+    {
+      "slope_X_deg": 0,
+      "stagger_m": 0.6,
+      "saw": "small_left",
+      "saw_center_m": [
+        2.3000000000000003,
+        0.0,
+        0.42
+      ],
+      "saw_axis": [
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    },
+    {
+      "slope_X_deg": 3,
+      "stagger_m": -0.6,
+      "saw": "large_right",
+      "saw_center_m": [
+        2.0607400512325302,
+        0.0,
+        0.3917385836288103
+      ],
+      "saw_axis": [
+        -0.052335956242943835,
+        0.0,
+        0.9986295347545738
+      ],
+      "overlap_pairs": [
+        {
+          "saw_part": "disc",
+          "foot_part": "left_foot_upper",
+          "overlap_m3": 0.00044713247383706224
+        },
+        {
+          "saw_part": "disc",
+          "foot_part": "left_foot_rib_3",
+          "overlap_m3": 0.00043105005004247466
+        },
+        {
+          "saw_part": "tooth_11",
+          "foot_part": "left_foot_upper",
+          "overlap_m3": 2.1058050225785672e-05
+        },
+        {
+          "saw_part": "tooth_12",
+          "foot_part": "left_foot_upper",
+          "overlap_m3": 4.786908835616871e-05
+        },
+        {
+          "saw_part": "tooth_12",
+          "foot_part": "left_foot_rib_3",
+          "overlap_m3": 3.057774701257385e-05
+        },
+        {
+          "saw_part": "guard",
+          "foot_part": "left_foot_upper",
+          "overlap_m3": 9.962561897153082e-05
+        }
+      ],
+      "overlap_pair_count": 6,
+      "sum_pair_overlap_m3": 0.001077313028445596,
+      "selected_pair_collision": true
+    },
+    {
+      "slope_X_deg": 3,
+      "stagger_m": -0.3,
+      "saw": "large_right",
+      "saw_center_m": [
+        2.0607400512325302,
+        0.0,
+        0.3917385836288103
+      ],
+      "saw_axis": [
+        -0.052335956242943835,
+        0.0,
+        0.9986295347545738
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    },
+    {
+      "slope_X_deg": 3,
+      "stagger_m": 0,
+      "saw": "large_right",
+      "saw_center_m": [
+        2.0607400512325302,
+        0.0,
+        0.3917385836288103
+      ],
+      "saw_axis": [
+        -0.052335956242943835,
+        0.0,
+        0.9986295347545738
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    },
+    {
+      "slope_X_deg": 3,
+      "stagger_m": 0.3,
+      "saw": "large_right",
+      "saw_center_m": [
+        2.0607400512325302,
+        0.0,
+        0.3917385836288103
+      ],
+      "saw_axis": [
+        -0.052335956242943835,
+        0.0,
+        0.9986295347545738
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    },
+    {
+      "slope_X_deg": 3,
+      "stagger_m": 0.6,
+      "saw": "large_right",
+      "saw_center_m": [
+        2.0607400512325302,
+        0.0,
+        0.3917385836288103
+      ],
+      "saw_axis": [
+        -0.052335956242943835,
+        0.0,
+        0.9986295347545738
+      ],
+      "overlap_pairs": [
+        {
+          "saw_part": "disc",
+          "foot_part": "right_foot_upper",
+          "overlap_m3": 0.0004471324742074252
+        },
+        {
+          "saw_part": "disc",
+          "foot_part": "right_foot_rib_3",
+          "overlap_m3": 0.00043105005004247634
+        },
+        {
+          "saw_part": "tooth_20",
+          "foot_part": "right_foot_upper",
+          "overlap_m3": 4.786908835616839e-05
+        },
+        {
+          "saw_part": "tooth_20",
+          "foot_part": "right_foot_rib_3",
+          "overlap_m3": 3.057774701257338e-05
+        },
+        {
+          "saw_part": "tooth_21",
+          "foot_part": "right_foot_upper",
+          "overlap_m3": 2.105804289156254e-05
+        },
+        {
+          "saw_part": "guard",
+          "foot_part": "right_foot_upper",
+          "overlap_m3": 9.962561700223698e-05
+        }
+      ],
+      "overlap_pair_count": 6,
+      "sum_pair_overlap_m3": 0.0010773130195124428,
+      "selected_pair_collision": true
+    },
+    {
+      "slope_X_deg": 3,
+      "stagger_m": -0.6,
+      "saw": "small_left",
+      "saw_center_m": [
+        2.3004111395736278,
+        0.0,
+        0.4042992131271168
+      ],
+      "saw_axis": [
+        -0.052335956242943835,
+        0.0,
+        0.9986295347545738
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    },
+    {
+      "slope_X_deg": 3,
+      "stagger_m": -0.3,
+      "saw": "small_left",
+      "saw_center_m": [
+        2.3004111395736278,
+        0.0,
+        0.4042992131271168
+      ],
+      "saw_axis": [
+        -0.052335956242943835,
+        0.0,
+        0.9986295347545738
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    },
+    {
+      "slope_X_deg": 3,
+      "stagger_m": 0,
+      "saw": "small_left",
+      "saw_center_m": [
+        2.3004111395736278,
+        0.0,
+        0.4042992131271168
+      ],
+      "saw_axis": [
+        -0.052335956242943835,
+        0.0,
+        0.9986295347545738
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    },
+    {
+      "slope_X_deg": 3,
+      "stagger_m": 0.3,
+      "saw": "small_left",
+      "saw_center_m": [
+        2.3004111395736278,
+        0.0,
+        0.4042992131271168
+      ],
+      "saw_axis": [
+        -0.052335956242943835,
+        0.0,
+        0.9986295347545738
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    },
+    {
+      "slope_X_deg": 3,
+      "stagger_m": 0.6,
+      "saw": "small_left",
+      "saw_center_m": [
+        2.3004111395736278,
+        0.0,
+        0.4042992131271168
+      ],
+      "saw_axis": [
+        -0.052335956242943835,
+        0.0,
+        0.9986295347545738
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    },
+    {
+      "slope_X_deg": 5,
+      "stagger_m": -0.6,
+      "saw": "large_right",
+      "saw_center_m": [
+        2.0620548630304576,
+        0.0,
+        0.37293589891626455
+      ],
+      "saw_axis": [
+        -0.08715574274765817,
+        0.0,
+        0.9961946980917455
+      ],
+      "overlap_pairs": [
+        {
+          "saw_part": "disc",
+          "foot_part": "left_foot_upper",
+          "overlap_m3": 0.0015137725492697476
+        },
+        {
+          "saw_part": "disc",
+          "foot_part": "left_foot_rib_3",
+          "overlap_m3": 6.49532525939289e-05
+        },
+        {
+          "saw_part": "tooth_11",
+          "foot_part": "left_foot_upper",
+          "overlap_m3": 5.202000000000007e-05
+        },
+        {
+          "saw_part": "tooth_12",
+          "foot_part": "left_foot_upper",
+          "overlap_m3": 5.202000000000009e-05
+        },
+        {
+          "saw_part": "tooth_12",
+          "foot_part": "left_foot_rib_3",
+          "overlap_m3": 4.7189673410365275e-06
+        },
+        {
+          "saw_part": "tooth_13",
+          "foot_part": "left_foot_upper",
+          "overlap_m3": 2.221851858757317e-06
+        },
+        {
+          "saw_part": "guard",
+          "foot_part": "left_foot_upper",
+          "overlap_m3": 0.0009482661798114655
+        },
+        {
+          "saw_part": "guard",
+          "foot_part": "left_foot_rib_3",
+          "overlap_m3": 0.0002250861824739393
+        }
+      ],
+      "overlap_pair_count": 8,
+      "sum_pair_overlap_m3": 0.0028630589833488753,
+      "selected_pair_collision": true
+    },
+    {
+      "slope_X_deg": 5,
+      "stagger_m": -0.3,
+      "saw": "large_right",
+      "saw_center_m": [
+        2.0620548630304576,
+        0.0,
+        0.37293589891626455
+      ],
+      "saw_axis": [
+        -0.08715574274765817,
+        0.0,
+        0.9961946980917455
+      ],
+      "overlap_pairs": [
+        {
+          "saw_part": "guard",
+          "foot_part": "left_foot_upper",
+          "overlap_m3": 4.9171959653469436e-05
+        }
+      ],
+      "overlap_pair_count": 1,
+      "sum_pair_overlap_m3": 4.9171959653469436e-05,
+      "selected_pair_collision": true
+    },
+    {
+      "slope_X_deg": 5,
+      "stagger_m": 0,
+      "saw": "large_right",
+      "saw_center_m": [
+        2.0620548630304576,
+        0.0,
+        0.37293589891626455
+      ],
+      "saw_axis": [
+        -0.08715574274765817,
+        0.0,
+        0.9961946980917455
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    },
+    {
+      "slope_X_deg": 5,
+      "stagger_m": 0.3,
+      "saw": "large_right",
+      "saw_center_m": [
+        2.0620548630304576,
+        0.0,
+        0.37293589891626455
+      ],
+      "saw_axis": [
+        -0.08715574274765817,
+        0.0,
+        0.9961946980917455
+      ],
+      "overlap_pairs": [
+        {
+          "saw_part": "guard",
+          "foot_part": "right_foot_upper",
+          "overlap_m3": 4.917195965366793e-05
+        }
+      ],
+      "overlap_pair_count": 1,
+      "sum_pair_overlap_m3": 4.917195965366793e-05,
+      "selected_pair_collision": true
+    },
+    {
+      "slope_X_deg": 5,
+      "stagger_m": 0.6,
+      "saw": "large_right",
+      "saw_center_m": [
+        2.0620548630304576,
+        0.0,
+        0.37293589891626455
+      ],
+      "saw_axis": [
+        -0.08715574274765817,
+        0.0,
+        0.9961946980917455
+      ],
+      "overlap_pairs": [
+        {
+          "saw_part": "disc",
+          "foot_part": "right_foot_upper",
+          "overlap_m3": 0.0015137725492697456
+        },
+        {
+          "saw_part": "disc",
+          "foot_part": "right_foot_rib_3",
+          "overlap_m3": 6.495325259343692e-05
+        },
+        {
+          "saw_part": "tooth_19",
+          "foot_part": "right_foot_upper",
+          "overlap_m3": 2.2218518587572635e-06
+        },
+        {
+          "saw_part": "tooth_20",
+          "foot_part": "right_foot_upper",
+          "overlap_m3": 5.201999999999996e-05
+        },
+        {
+          "saw_part": "tooth_20",
+          "foot_part": "right_foot_rib_3",
+          "overlap_m3": 4.71896734103649e-06
+        },
+        {
+          "saw_part": "tooth_21",
+          "foot_part": "right_foot_upper",
+          "overlap_m3": 5.2020000000000034e-05
+        },
+        {
+          "saw_part": "guard",
+          "foot_part": "right_foot_upper",
+          "overlap_m3": 0.0009482661940183893
+        },
+        {
+          "saw_part": "guard",
+          "foot_part": "right_foot_rib_3",
+          "overlap_m3": 0.00022508618247412795
+        }
+      ],
+      "overlap_pair_count": 8,
+      "sum_pair_overlap_m3": 0.0028630589975554934,
+      "selected_pair_collision": true
+    },
+    {
+      "slope_X_deg": 5,
+      "stagger_m": -0.6,
+      "saw": "small_left",
+      "saw_center_m": [
+        2.3011415905724766,
+        0.0,
+        0.39385327717570257
+      ],
+      "saw_axis": [
+        -0.08715574274765817,
+        0.0,
+        0.9961946980917455
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    },
+    {
+      "slope_X_deg": 5,
+      "stagger_m": -0.3,
+      "saw": "small_left",
+      "saw_center_m": [
+        2.3011415905724766,
+        0.0,
+        0.39385327717570257
+      ],
+      "saw_axis": [
+        -0.08715574274765817,
+        0.0,
+        0.9961946980917455
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    },
+    {
+      "slope_X_deg": 5,
+      "stagger_m": 0,
+      "saw": "small_left",
+      "saw_center_m": [
+        2.3011415905724766,
+        0.0,
+        0.39385327717570257
+      ],
+      "saw_axis": [
+        -0.08715574274765817,
+        0.0,
+        0.9961946980917455
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    },
+    {
+      "slope_X_deg": 5,
+      "stagger_m": 0.3,
+      "saw": "small_left",
+      "saw_center_m": [
+        2.3011415905724766,
+        0.0,
+        0.39385327717570257
+      ],
+      "saw_axis": [
+        -0.08715574274765817,
+        0.0,
+        0.9961946980917455
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    },
+    {
+      "slope_X_deg": 5,
+      "stagger_m": 0.6,
+      "saw": "small_left",
+      "saw_center_m": [
+        2.3011415905724766,
+        0.0,
+        0.39385327717570257
+      ],
+      "saw_axis": [
+        -0.08715574274765817,
+        0.0,
+        0.9961946980917455
+      ],
+      "overlap_pairs": [],
+      "overlap_pair_count": 0,
+      "sum_pair_overlap_m3": 0,
+      "selected_pair_collision": false
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+stage,description,mass_kg,cg_x_m,cg_y_m,cg_z_m,theta_deg
+A,"Basic structural frame and arm drives, no equipment",17100.0,0.35208831775241334,-0.039192271214285965,3.7685880306653763,0.0
+B,"Equipped, saw deployed, both hands on vertical tree axis but no tree mass",31400.0,0.606511472406569,-0.021343561712238533,3.65534571096745,0.0
+C,"Equipped plus baseline tree at90deg, saw stowed",32863.196778409445,0.8653837980829885,-0.11407310940658114,3.6924466761048604,90.0

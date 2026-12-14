@@ -1,0 +1,12 @@
+{
+  "project": "FORESTER-10",
+  "revision": "0.2.0",
+  "date": "2026-12-14",
+  "supersedes": "0.1.0",
+  "original_report_filename": "forester_10m_report.pdf",
+  "original_report_sha256": "03409f4e59f7fabc3e941b68c9e3e70aa4f4bdd55fb47f93ad70d6e6dcde8d05",
+  "previous_spec_sha256": "954249e3f47008df16b08d62953f5200f89f23a7886a7bc146bc2ee057de70a7",
+  "current_spec_sha256": "aebe4e6afeab686f76e41979baea80f44e61c1272ab8d27c92d8e6b631b0acce",
+  "request": "No outriggers; young pine specialization for Mari El; large trees unheld; two leg circular saws; anthropomorphic operator interface.",
+  "note": "Previous files are preserved. Current figures are generated from the v0.2 specification and revised pose model."
+}

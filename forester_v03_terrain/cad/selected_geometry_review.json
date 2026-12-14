@@ -1,0 +1,139 @@
+{
+  "terrain_spec_sha256": "fb9c8d942fb07354924a16ffb434a00d54263f7569b90d9db9126ae4d5750992",
+  "input_sha256": "aebe4e6afeab686f76e41979baea80f44e61c1272ab8d27c92d8e6b631b0acce",
+  "pose_source_sha256": "1dc4ba64fbfba50afddea66bceffb50d33e9192c734b0a3cbf65a621c2a06e86",
+  "scope": "Selected exact-BREP intersections at listed poses only; not all pairs or full continuous motion. Same-assembly attachments, saw carriage into calf mount, tree contact with feed rollers and saw teeth are excluded.",
+  "not_validated": [
+    "saw deployment sweep",
+    "joint range and hose sweep",
+    "full self-collision matrix",
+    "closed jaw actuation",
+    "cutting process and directional felling",
+    "deformable soil and crown"
+  ],
+  "selected_poses": {
+    "X_+0__capture": {
+      "unintended_trunk_overlaps": [],
+      "saw_vs_legs_overlaps": [],
+      "arm_vs_body_overlaps": [],
+      "left_vs_right_arm_overlaps": [],
+      "robot_ground_penetrations": [],
+      "tree_min_z_m": 0.41999999999999993,
+      "tested_pairs": {
+        "trunk_vs_robot": 645,
+        "saw_vs_legs": 2990,
+        "arm_vs_body": 3024,
+        "left_vs_right_arm": 441
+      },
+      "gripper_min_z_m": 4.51,
+      "selected_overlap_count": 0
+    },
+    "X_+0__placement": {
+      "unintended_trunk_overlaps": [],
+      "saw_vs_legs_overlaps": [],
+      "arm_vs_body_overlaps": [],
+      "left_vs_right_arm_overlaps": [],
+      "robot_ground_penetrations": [],
+      "tree_min_z_m": -2.2737367544323206e-16,
+      "tested_pairs": {
+        "trunk_vs_robot": 640,
+        "saw_vs_legs": 3036,
+        "arm_vs_body": 3024,
+        "left_vs_right_arm": 441
+      },
+      "gripper_min_z_m": 0.1971346098470026,
+      "selected_overlap_count": 0
+    },
+    "X_+3__capture": {
+      "unintended_trunk_overlaps": [],
+      "saw_vs_legs_overlaps": [],
+      "arm_vs_body_overlaps": [],
+      "left_vs_right_arm_overlaps": [],
+      "robot_ground_penetrations": [],
+      "tree_min_z_m": 0.4121496065635575,
+      "tested_pairs": {
+        "trunk_vs_robot": 645,
+        "saw_vs_legs": 2990,
+        "arm_vs_body": 3024,
+        "left_vs_right_arm": 441
+      },
+      "gripper_min_z_m": 4.494099102675998,
+      "selected_overlap_count": 0
+    },
+    "X_+3__placement": {
+      "unintended_trunk_overlaps": [],
+      "saw_vs_legs_overlaps": [],
+      "arm_vs_body_overlaps": [],
+      "left_vs_right_arm_overlaps": [],
+      "robot_ground_penetrations": [],
+      "tree_min_z_m": -2.2737367544323206e-16,
+      "tested_pairs": {
+        "trunk_vs_robot": 640,
+        "saw_vs_legs": 3036,
+        "arm_vs_body": 3024,
+        "left_vs_right_arm": 441
+      },
+      "gripper_min_z_m": 0.1971346098470026,
+      "selected_overlap_count": 0
+    },
+    "X_+5__capture": {
+      "unintended_trunk_overlaps": [],
+      "saw_vs_legs_overlaps": [],
+      "arm_vs_body_overlaps": [],
+      "left_vs_right_arm_overlaps": [],
+      "robot_ground_penetrations": [],
+      "tree_min_z_m": 0.4069266385878503,
+      "tested_pairs": {
+        "trunk_vs_robot": 645,
+        "saw_vs_legs": 2990,
+        "arm_vs_body": 3024,
+        "left_vs_right_arm": 441
+      },
+      "gripper_min_z_m": 4.477290762442011,
+      "selected_overlap_count": 0
+    },
+    "X_+5__placement": {
+      "unintended_trunk_overlaps": [],
+      "saw_vs_legs_overlaps": [],
+      "arm_vs_body_overlaps": [],
+      "left_vs_right_arm_overlaps": [],
+      "robot_ground_penetrations": [],
+      "tree_min_z_m": -2.2737367544323206e-16,
+      "tested_pairs": {
+        "trunk_vs_robot": 640,
+        "saw_vs_legs": 3036,
+        "arm_vs_body": 3024,
+        "left_vs_right_arm": 441
+      },
+      "gripper_min_z_m": 0.1971346098470026,
+      "selected_overlap_count": 0
+    },
+    "X_+10__capture": {
+      "unintended_trunk_overlaps": [],
+      "saw_vs_legs_overlaps": [],
+      "arm_vs_body_overlaps": [
+        {
+          "part_1": "R_grip_frame_upper",
+          "part_2": "sensor_head_shell",
+          "overlap_m3": 0.0008913272621694584
+        },
+        {
+          "part_1": "R_grip_jaw_1",
+          "part_2": "sensor_head_shell",
+          "overlap_m3": 0.0030816702267335225
+        }
+      ],
+      "left_vs_right_arm_overlaps": [],
+      "robot_ground_penetrations": [],
+      "tree_min_z_m": 0.39395277334995943,
+      "tested_pairs": {
+        "trunk_vs_robot": 645,
+        "saw_vs_legs": 2990,
+        "arm_vs_body": 3024,
+        "left_vs_right_arm": 441
+      },
+      "gripper_min_z_m": 4.413703092322691,
+      "selected_overlap_count": 2
+    }
+  }
+}

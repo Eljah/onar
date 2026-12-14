@@ -1,0 +1,175 @@
+{
+  "base_spec_sha256": "aebe4e6afeab686f76e41979baea80f44e61c1272ab8d27c92d8e6b631b0acce",
+  "terrain_spec_sha256": "fb9c8d942fb07354924a16ffb434a00d54263f7569b90d9db9126ae4d5750992",
+  "input_files_sha256": {
+    "results/baseline_summary.json": "2798b52f0031241e1501da9155f68954fb081a410691e11cc02f32a0469c4c2d",
+    "results/selected_trajectories.json": "6c14b4d79a5567977b7f63859f5502235c880a115cfd1234ceb865263ba12702",
+    "results/selected_poses.json": "1dc4ba64fbfba50afddea66bceffb50d33e9192c734b0a3cbf65a621c2a06e86",
+    "results/search_candidates.json": "a0e31ea91d313dbe71ab075d041a9bd700d1e52a0a12e9282247077c6f8aacd9"
+  },
+  "scenario_count": 13,
+  "all_load_cases_rechecked_including_ideal_unload": 4893,
+  "selected_CAD_geometry_snapshots_mass_accounting_checked": 78,
+  "contact_states_encountered": [
+    "FULL_CONTACT",
+    "PARTIAL_CONTACT"
+  ],
+  "max_residuals": {
+    "machine_mass_kg": 0.0,
+    "machine_cg_m": 4.579669976578771e-16,
+    "limb_length_m": 8.881784197001252e-16,
+    "normal_force_N": 3.361579729244113e-06,
+    "normal_first_moment_Nm": 4.980800440534949e-06,
+    "ground_force_N": 3.361579729251987e-06,
+    "ground_moment_Nm": 5.299007788549259e-06,
+    "contact_peak_Pa": 2.9103830456733704e-11,
+    "contact_area_m2": 2.6645352591003757e-15,
+    "hand_force_N": 1.9326762412674725e-12,
+    "hand_moment_Nm": 4.36654498061557e-11,
+    "slope_capture_axis": 2.237726045655905e-16,
+    "slope_capture_gravity_moment_Nm": 3.637978807091713e-12,
+    "feed_net_force_N": 5.1448789686149945e-12,
+    "feed_net_moment_Nm": 5.999908354159067e-11,
+    "selected_stability_ratio": 8.881784197001252e-15,
+    "reported_pressure_kPa": 0.0,
+    "reported_arm_utilization": 0.0,
+    "reported_leg_utilization": 0.0
+  },
+  "numerical_equations_agree": true,
+  "optimization_review": "Reported selected extrema match full sampled paths. Coarse grid minima and selected full values are recorded separately; no global or continuous optimum is claimed.",
+  "CAD_review_scope": "This audit verifies coordinate/mass accounting. Actual intersections require the separate CAD selected_geometry_review.json.",
+  "ground_release_validated": false,
+  "scenarios": [
+    {
+      "scenario_id": "X_+0",
+      "held_load_cases_rechecked": 376,
+      "selected_posture_id": "c1.000_x-0.30_s+0.60",
+      "selected_full_pressure_kPa": 50.108155597728995,
+      "minimum_coarse_pressure_kPa": 50.108155597728995,
+      "selected_pressure_above_coarse_minimum_kPa": 0.0,
+      "numerical_constraints_pass": true,
+      "CAD_pass_not_inferred": true
+    },
+    {
+      "scenario_id": "X_+3",
+      "held_load_cases_rechecked": 376,
+      "selected_posture_id": "c1.000_x-0.30_s+0.60",
+      "selected_full_pressure_kPa": 60.24214250998609,
+      "minimum_coarse_pressure_kPa": 60.24214250998609,
+      "selected_pressure_above_coarse_minimum_kPa": 0.0,
+      "numerical_constraints_pass": true,
+      "CAD_pass_not_inferred": true
+    },
+    {
+      "scenario_id": "X_+5",
+      "held_load_cases_rechecked": 372,
+      "selected_posture_id": "c1.000_x-0.30_s+0.60",
+      "selected_full_pressure_kPa": 68.41015518359976,
+      "minimum_coarse_pressure_kPa": 68.41015518359976,
+      "selected_pressure_above_coarse_minimum_kPa": 0.0,
+      "numerical_constraints_pass": true,
+      "CAD_pass_not_inferred": true
+    },
+    {
+      "scenario_id": "X_-3",
+      "held_load_cases_rechecked": 376,
+      "selected_posture_id": "c0.900_x-0.30_s+0.30",
+      "selected_full_pressure_kPa": 48.385545807779714,
+      "minimum_coarse_pressure_kPa": 48.36230131272928,
+      "selected_pressure_above_coarse_minimum_kPa": 0.023244495050434466,
+      "numerical_constraints_pass": true,
+      "CAD_pass_not_inferred": true
+    },
+    {
+      "scenario_id": "X_-5",
+      "held_load_cases_rechecked": 372,
+      "selected_posture_id": "c1.000_x+0.00_s+0.30",
+      "selected_full_pressure_kPa": 54.62037853309268,
+      "minimum_coarse_pressure_kPa": 54.62037853309268,
+      "selected_pressure_above_coarse_minimum_kPa": 0.0,
+      "numerical_constraints_pass": true,
+      "CAD_pass_not_inferred": true
+    },
+    {
+      "scenario_id": "X_+10",
+      "held_load_cases_rechecked": 372,
+      "selected_posture_id": "c1.000_x-0.30_s+0.30",
+      "selected_full_pressure_kPa": 88.13458973293099,
+      "minimum_coarse_pressure_kPa": 88.13458973293099,
+      "selected_pressure_above_coarse_minimum_kPa": 0.0,
+      "numerical_constraints_pass": false,
+      "CAD_pass_not_inferred": true
+    },
+    {
+      "scenario_id": "X_-10",
+      "held_load_cases_rechecked": 372,
+      "selected_posture_id": "c0.000_x+0.30_s-0.30",
+      "selected_full_pressure_kPa": 59.43987415761173,
+      "minimum_coarse_pressure_kPa": 59.2408786105818,
+      "selected_pressure_above_coarse_minimum_kPa": 0.19899554702993072,
+      "numerical_constraints_pass": true,
+      "CAD_pass_not_inferred": true
+    },
+    {
+      "scenario_id": "Y_+3",
+      "held_load_cases_rechecked": 384,
+      "selected_posture_id": "c1.000_x-0.30_s+0.00",
+      "selected_full_pressure_kPa": 50.56999218723265,
+      "minimum_coarse_pressure_kPa": 50.56999218723265,
+      "selected_pressure_above_coarse_minimum_kPa": 0.0,
+      "numerical_constraints_pass": true,
+      "CAD_pass_not_inferred": true
+    },
+    {
+      "scenario_id": "Y_+5",
+      "held_load_cases_rechecked": 380,
+      "selected_posture_id": "c1.000_x-0.30_s+0.00",
+      "selected_full_pressure_kPa": 53.03118068250058,
+      "minimum_coarse_pressure_kPa": 53.00547267106368,
+      "selected_pressure_above_coarse_minimum_kPa": 0.0257080114369046,
+      "numerical_constraints_pass": true,
+      "CAD_pass_not_inferred": true
+    },
+    {
+      "scenario_id": "Y_-3",
+      "held_load_cases_rechecked": 376,
+      "selected_posture_id": "c0.950_x-0.30_s+0.60",
+      "selected_full_pressure_kPa": 53.919669912003975,
+      "minimum_coarse_pressure_kPa": 53.63667138928674,
+      "selected_pressure_above_coarse_minimum_kPa": 0.2829985227172358,
+      "numerical_constraints_pass": true,
+      "CAD_pass_not_inferred": true
+    },
+    {
+      "scenario_id": "Y_-5",
+      "held_load_cases_rechecked": 372,
+      "selected_posture_id": "c0.900_x-0.30_s+0.60",
+      "selected_full_pressure_kPa": 57.300820903736614,
+      "minimum_coarse_pressure_kPa": 56.96617864049768,
+      "selected_pressure_above_coarse_minimum_kPa": 0.3346422632389334,
+      "numerical_constraints_pass": true,
+      "CAD_pass_not_inferred": true
+    },
+    {
+      "scenario_id": "Y_+10",
+      "held_load_cases_rechecked": 388,
+      "selected_posture_id": "c1.000_x-0.30_s+0.00",
+      "selected_full_pressure_kPa": 62.214906816920646,
+      "minimum_coarse_pressure_kPa": 61.994953804430004,
+      "selected_pressure_above_coarse_minimum_kPa": 0.2199530124906417,
+      "numerical_constraints_pass": true,
+      "CAD_pass_not_inferred": true
+    },
+    {
+      "scenario_id": "Y_-10",
+      "held_load_cases_rechecked": 364,
+      "selected_posture_id": "c0.950_x-0.30_s+0.30",
+      "selected_full_pressure_kPa": 67.75789166415908,
+      "minimum_coarse_pressure_kPa": 67.22421507669148,
+      "selected_pressure_above_coarse_minimum_kPa": 0.5336765874675962,
+      "numerical_constraints_pass": true,
+      "CAD_pass_not_inferred": true
+    }
+  ],
+  "metadata_refresh": "baseline_summary was extended with descriptive clamp requirements after the numerical audit. Trajectories, CAD-coordinate snapshots and search candidates are unchanged; selected pressure extrema, posture IDs and case counts rechecked."
+}

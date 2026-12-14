@@ -1,0 +1,14 @@
+{
+  "pages": 10,
+  "pdf_size_bytes": 678127,
+  "pdf_sha256": "57e0ea143b0378982fd2fd1eee7f5981c85ff99fe7c1cf398154d782d4ad921f",
+  "page_size": "A4",
+  "fonts": "Embedded DejaVu Sans family",
+  "all_pages_rendered": true,
+  "all_pages_visually_reviewed": true,
+  "visual_review": "No page overflow, clipped table contents, missing Cyrillic glyphs or overlapping labels observed. Updated pages7/9/10 inspected individually.",
+  "numeric_spot_checks": "Key reported values verified present against final summary.json; spec SHA256 checked by generator.",
+  "source": "build_report.py",
+  "input_spec_sha256": "954249e3f47008df16b08d62953f5200f89f23a7886a7bc146bc2ee057de70a7",
+  "final_wording_review": "Page8 explicitly separates geometric reachability from failed force target for25m/40cm."
+}

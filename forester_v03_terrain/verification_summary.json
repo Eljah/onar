@@ -1,0 +1,66 @@
+{
+  "all_release_checks_passed": true,
+  "base_spec_sha256": "aebe4e6afeab686f76e41979baea80f44e61c1272ab8d27c92d8e6b631b0acce",
+  "terrain_spec_sha256": "fb9c8d942fb07354924a16ffb434a00d54263f7569b90d9db9126ae4d5750992",
+  "selected_poses_sha256": "1dc4ba64fbfba50afddea66bceffb50d33e9192c734b0a3cbf65a621c2a06e86",
+  "checked_input_stamps": [
+    "results/baseline_summary.json",
+    "results/mass_envelope.json",
+    "results/numeric_checks.json",
+    "results/independent_terrain_review.json",
+    "cad/validation.json",
+    "cad/selected_geometry_review.json"
+  ],
+  "baseline_cases": 13,
+  "mass_samples": 92,
+  "mass_coordinate_snapshots": 78,
+  "maximum_mass_error_kg": 0.0,
+  "maximum_cg_error_m": 8.881784197001252e-16,
+  "CAD_meshes": {
+    "X_+0__capture": {
+      "vertices": 21041,
+      "triangles": 21372
+    },
+    "X_+0__placement": {
+      "vertices": 21125,
+      "triangles": 21480
+    },
+    "X_+3__capture": {
+      "vertices": 21041,
+      "triangles": 21372
+    },
+    "X_+3__placement": {
+      "vertices": 21125,
+      "triangles": 21480
+    },
+    "X_+5__capture": {
+      "vertices": 21041,
+      "triangles": 21372
+    },
+    "X_+5__placement": {
+      "vertices": 21125,
+      "triangles": 21480
+    },
+    "X_+10__capture": {
+      "vertices": 21041,
+      "triangles": 21372
+    }
+  },
+  "CAD_clear_selected_poses": [
+    "X_+0__capture",
+    "X_+0__placement",
+    "X_+3__capture",
+    "X_+3__placement",
+    "X_+5__capture",
+    "X_+5__placement"
+  ],
+  "CAD_rejected_selected_poses": [
+    "X_+10__capture"
+  ],
+  "jar_sha256": "8cf9f33d60cff1234e458f6a1caa66605728b4627e75acc483624efa5b90846c",
+  "jar_class_count": 26,
+  "jar_class_major_version": 61,
+  "report_sha256": "9302f275ca3323bfb830397833eb45788dff5110ea7436128fdf9e78303eb4f0",
+  "report_reviewed_page_count": 6,
+  "scope": "Delivered-file consistency. Existing independent mathematical and selected CAD audits retained; no new physical certification or continuous-motion claim."
+}

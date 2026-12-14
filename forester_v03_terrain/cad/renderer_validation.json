@@ -1,0 +1,9 @@
+{
+  "pose_source_sha256": "1dc4ba64fbfba50afddea66bceffb50d33e9192c734b0a3cbf65a621c2a06e86",
+  "source": "checked CAD triangle meshes",
+  "rendered": [
+    "terrain_X5_capture.png",
+    "terrain_X5_placement.png",
+    "terrain_X10_collision.png"
+  ]
+}

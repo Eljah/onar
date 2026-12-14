@@ -1,0 +1,33 @@
+{
+  "pose_0": {
+    "valid": true,
+    "components": 136,
+    "solids": 136,
+    "triangles": 15562
+  },
+  "pose_45": {
+    "valid": true,
+    "components": 136,
+    "solids": 136,
+    "triangles": 15562
+  },
+  "pose_90": {
+    "valid": true,
+    "components": 136,
+    "solids": 136,
+    "triangles": 15562
+  },
+  "step_roundtrip": {
+    "valid": true,
+    "solids": 128,
+    "bbox_mm": {
+      "xmin": -3900.0,
+      "xmax": 4170.0,
+      "ymin": -3700.0,
+      "ymax": 3700.0,
+      "zmin": 0.0,
+      "zmax": 10000.0
+    },
+    "height_m": 10.0
+  }
+}

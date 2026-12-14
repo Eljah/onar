@@ -6,6 +6,8 @@
 
 ![Выбранная поза захвата на уклоне](forester_v03_terrain/cad/terrain_X5_capture.png)
 
+**После клонирования выполните `java Restore.java` из корня проекта (JDK 17+).** Команда восстановит два ZIP и два JSON и проверит все 252 материала.
+
 ## Материалы
 
 | Версия | Содержание | Отчёт |
@@ -18,7 +20,7 @@
 
 **Изображения:** [общая компоновка](forester_v02/cad/forester_10m_isometric.png), [укладка на уклоне](forester_v03_terrain/cad/terrain_X5_placement.png), [отклонённая поза с коллизией](forester_v03_terrain/cad/terrain_X10_collision.png), [давление под стопами](forester_v03_terrain/report/figures/pressure_footprints.png).
 
-**Расчёт:** [формулы и методика](forester_v03_terrain/analysis/METHOD_RU.md), [пояснения](forester_v03_terrain/CALCULATION_NOTES_RU.md), [сводка уклонов](forester_v03_terrain/results/baseline_summary.json), [массовые сценарии CSV](forester_v03_terrain/results/mass_envelope.csv), [полные траектории JSON](forester_v03_terrain/results/selected_trajectories.json), [первичные источники](forester_v03_terrain/sources.json). Крупный файл траекторий удобнее скачать.
+**Расчёт:** [формулы и методика](forester_v03_terrain/analysis/METHOD_RU.md), [пояснения](forester_v03_terrain/CALCULATION_NOTES_RU.md), [сводка уклонов](forester_v03_terrain/results/baseline_summary.json), [массовые сценарии CSV](forester_v03_terrain/results/mass_envelope.csv), [полные траектории JSON](parts/selected_trajectories.json.gz), [первичные источники](forester_v03_terrain/sources.json). Для распаковки используйте команду ниже.
 
 ## Запуск
 
@@ -37,6 +39,6 @@ java -jar analysis/target/forester-terrain-0.3.0.jar base_machine_spec.json terr
 
 ## Комплект и целостность
 
-Архивы: [v03 complete — v02 + v03](archives/forester_10m_v03_complete.zip), [v02](archives/forester_10m_v02.zip), [v01](archives/forester_10m_v01.zip). [История исследования](research_history/README.md) поясняет промежуточные материалы; [input_reports](input_reports/) содержит полученные исходные PDF.
+В [parts](parts/) находятся части ZIP v02 и v03, а также сжатые JSON с траекториями и кандидатами поиска. Программа [Restore.java](Restore.java) собирает архивы в [archives](archives/), распаковывает JSON в каталог результатов v03 и сверяет файлы по [SHA256SUMS](SHA256SUMS). Существующие файлы сохраняются. При несовпадении контрольной суммы проверка останавливается.
 
-[PUBLICATION_MANIFEST.json](PUBLICATION_MANIFEST.json) перечисляет относительные пути, размеры и SHA-256. Исходные **257 материалов** сохранены без изменения байтов; навигация, настройки Git и публикационный манифест добавлены отдельно. Исходные манифесты версий и [проверка полного архива](publication/forester_v03_archive_validation.json) также сохранены.
+[Манифест](PUBLICATION_MANIFEST.json) содержит пути, размеры и SHA-256 оригиналов. В [input_reports](input_reports/) сохранены отдельные версии PDF, отличающиеся от экземпляров в ZIP. Историю изменений см. в [v01](forester_v01/CHANGELOG.md), [v02](forester_v02/CHANGELOG.md) и [описании v03](START_HERE_RU.md).

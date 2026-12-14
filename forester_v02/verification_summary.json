@@ -1,0 +1,29 @@
+{
+  "input_sha256": "aebe4e6afeab686f76e41979baea80f44e61c1272ab8d27c92d8e6b631b0acce",
+  "checks": {
+    "same_specification_sha256": true,
+    "no_outriggers": true,
+    "solver_numerical_consistency": true,
+    "cad_all_selected_solids_valid": true,
+    "standing_height_10m": true,
+    "selected_brep_overlaps_zero": true,
+    "cad_pose_keys_match": true,
+    "link_coordinates_consistent": true,
+    "mass_centers_consistent": true,
+    "neck_and_head_mass_consistent": true,
+    "mesh_indices_and_coordinates_valid": true,
+    "no_outrigger_mesh_parts": true,
+    "viewer_javascript_syntax": true,
+    "viewer_matches_specification": true,
+    "viewer_has_all_cad_poses": true,
+    "viewer_has_static_table": true,
+    "viewer_no_webgl_modes_execute": true
+  },
+  "all_pass": true,
+  "max_link_error_m": 8.881784197001252e-16,
+  "max_mass_cg_error_m": 8.881784197001252e-16,
+  "max_head_cg_error_m": 0.0,
+  "mesh_triangles_total": 207588,
+  "mesh_vertices_total": 206904,
+  "scope": "Consistency of delivered inputs, solver outputs, selected CAD checks, viewer syntax and all 10 no-WebGL fallback modes in a DOM stub. Real browser graphics, manufacturing, gait, continuous collision and field operation are not validated."
+}

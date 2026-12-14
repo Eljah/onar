@@ -1,0 +1,10 @@
+{
+  "force_balance_max_residual_N": 1.4551915228366852E-11,
+  "moment_balance_max_residual_Nm": 5.820766091346741E-10,
+  "ik_link_length_max_residual_m": 1.3322676295501878E-15,
+  "evaluated_force_balance_cases": 66735,
+  "mass_budget_kg": 31400.0,
+  "mass_budget_matches_31400_kg": true,
+  "force_moment_ik_check_pass": true,
+  "interpretation": "Numerical equation/geometry checks; these do not validate real-machine strength or safety."
+}

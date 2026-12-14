@@ -1,0 +1,746 @@
+{
+  "production_source_sha256": "c9e8595dc3a642fd3050e854c597300958c8a564488492b1fd5633fcf380eb33",
+  "method": "Known affine fields independently integrated by x intervals and 4-point Gauss quadrature; solved fields reintegrated. Hull checked with QHull. Traction force/yaw checked directly.",
+  "cases_checked": 30,
+  "max_force_residual_N": 3.7158315535634756e-07,
+  "max_first_moment_residual_Nm": 2.322340151295066e-07,
+  "max_contact_area_difference_m2": 4.440892098500626e-16,
+  "max_foot_normal_difference_N": 1.1641532182693481e-10,
+  "known_coefficients_recovered_max_error": 1.6158392099896446e-06,
+  "normal_and_hull_checks_passed": true,
+  "interpretation": "Numerical implementation agrees with the selected mathematical model. This does not validate soil response, load assumptions, gait or collision freedom.",
+  "details": [
+    {
+      "half_stagger_m": -0.6,
+      "known_coefficients": [
+        40000.0,
+        0.0,
+        0.0
+      ],
+      "status": "FULL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 6.0935914745408515e-12,
+      "force_error_N": 0.0,
+      "first_moment_max_error_Nm": 2.1827872842550278e-11,
+      "peak_pressure_error_Pa": 7.275957614183426e-12,
+      "contact_area_error_m2": 0.0,
+      "foot_normal_max_error_N": 1.4551915228366852e-11,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 0.0,
+        "yaw_residual_Nm": 0.0,
+        "mu_required_per_foot": [
+          0.2528317292224196,
+          0.015104441692241793
+        ],
+        "friction_ok": true
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": -0.6,
+      "known_coefficients": [
+        38000.0,
+        22000.0,
+        -5000.0
+      ],
+      "status": "FULL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 2.546585164964199e-11,
+      "force_error_N": 0.0,
+      "first_moment_max_error_Nm": 4.3655745685100555e-11,
+      "peak_pressure_error_Pa": 0.0,
+      "contact_area_error_m2": 0.0,
+      "foot_normal_max_error_N": 1.4551915228366852e-11,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 1.8189894035458565e-12,
+        "yaw_residual_Nm": 1.0913936421275139e-11,
+        "mu_required_per_foot": [
+          0.36129705730815626,
+          0.00846326808769284
+        ],
+        "friction_ok": true
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": -0.6,
+      "known_coefficients": [
+        20000.0,
+        45000.0,
+        32000.0
+      ],
+      "status": "PARTIAL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 5.4569682106375694e-11,
+      "force_error_N": 0.0,
+      "first_moment_max_error_Nm": 2.9103830456733704e-11,
+      "peak_pressure_error_Pa": 0.0,
+      "contact_area_error_m2": 0.0,
+      "foot_normal_max_error_N": 1.3642420526593924e-12,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 0.0,
+        "yaw_residual_Nm": 7.275957614183426e-12,
+        "mu_required_per_foot": [
+          9.194415980976862,
+          0.05259665051136894
+        ],
+        "friction_ok": false
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": -0.6,
+      "known_coefficients": [
+        -15000.0,
+        60000.0,
+        -40000.0
+      ],
+      "status": "PARTIAL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 5.749971023760736e-07,
+      "force_error_N": 2.2650056052953005e-07,
+      "first_moment_max_error_Nm": 5.375113687478006e-08,
+      "peak_pressure_error_Pa": 1.4551915228366852e-11,
+      "contact_area_error_m2": 4.440892098500626e-16,
+      "foot_normal_max_error_N": 1.0913936421275139e-11,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 0.0,
+        "yaw_residual_Nm": 0.0,
+        "mu_required_per_foot": [
+          0.8314107070901827,
+          0.08771622123790296
+        ],
+        "friction_ok": false
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": -0.6,
+      "known_coefficients": [
+        -50000.0,
+        0.0,
+        80000.0
+      ],
+      "status": "PARTIAL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 5.820766091346741e-11,
+      "force_error_N": 0.0,
+      "first_moment_max_error_Nm": 7.275957614183426e-12,
+      "peak_pressure_error_Pa": 0.0,
+      "contact_area_error_m2": 4.440892098500626e-16,
+      "foot_normal_max_error_N": 0.0,
+      "hull_vertices_match": true,
+      "tangential": null,
+      "tangential_status_valid": false
+    },
+    {
+      "half_stagger_m": -0.6,
+      "known_coefficients": [
+        -40000.0,
+        -75000.0,
+        25000.0
+      ],
+      "status": "PARTIAL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 2.2970198187977076e-08,
+      "force_error_N": 5.180481821298599e-09,
+      "first_moment_max_error_Nm": 3.6088749766349792e-09,
+      "peak_pressure_error_Pa": 0.0,
+      "contact_area_error_m2": 2.220446049250313e-16,
+      "foot_normal_max_error_N": 2.1827872842550278e-11,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 1.8189894035458565e-12,
+        "yaw_residual_Nm": 0.0,
+        "mu_required_per_foot": [
+          0.6321198835251823,
+          0.6689942575701434
+        ],
+        "friction_ok": false
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": -0.3,
+      "known_coefficients": [
+        40000.0,
+        0.0,
+        0.0
+      ],
+      "status": "FULL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 2.4580589114484615e-12,
+      "force_error_N": 0.0,
+      "first_moment_max_error_Nm": 0.0,
+      "peak_pressure_error_Pa": 7.275957614183426e-12,
+      "contact_area_error_m2": 0.0,
+      "foot_normal_max_error_N": 1.4551915228366852e-11,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 0.0,
+        "yaw_residual_Nm": 3.637978807091713e-12,
+        "mu_required_per_foot": [
+          0.26654295350449947,
+          0.02137308025125594
+        ],
+        "friction_ok": true
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": -0.3,
+      "known_coefficients": [
+        38000.0,
+        22000.0,
+        -5000.0
+      ],
+      "status": "FULL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 3.637978807091713e-12,
+      "force_error_N": 0.0,
+      "first_moment_max_error_Nm": 7.275957614183426e-12,
+      "peak_pressure_error_Pa": 1.4551915228366852e-11,
+      "contact_area_error_m2": 0.0,
+      "foot_normal_max_error_N": 1.4551915228366852e-11,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 0.0,
+        "yaw_residual_Nm": 0.0,
+        "mu_required_per_foot": [
+          0.30807899710370773,
+          0.031011536463294898
+        ],
+        "friction_ok": true
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": -0.3,
+      "known_coefficients": [
+        20000.0,
+        45000.0,
+        32000.0
+      ],
+      "status": "PARTIAL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 1.9972503650933504e-09,
+      "force_error_N": 2.4156179279088974e-09,
+      "first_moment_max_error_Nm": 2.561137080192566e-09,
+      "peak_pressure_error_Pa": 0.0,
+      "contact_area_error_m2": 4.440892098500626e-16,
+      "foot_normal_max_error_N": 1.1641532182693481e-10,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 0.0,
+        "yaw_residual_Nm": 7.275957614183426e-12,
+        "mu_required_per_foot": [
+          3.0847768362000956,
+          0.08620877793681281
+        ],
+        "friction_ok": false
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": -0.3,
+      "known_coefficients": [
+        -15000.0,
+        60000.0,
+        -40000.0
+      ],
+      "status": "PARTIAL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 2.8689828468486667e-07,
+      "force_error_N": 1.1867086868733168e-07,
+      "first_moment_max_error_Nm": 8.293136488646269e-08,
+      "peak_pressure_error_Pa": 0.0,
+      "contact_area_error_m2": 4.440892098500626e-16,
+      "foot_normal_max_error_N": 2.1827872842550278e-11,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 4.067383956680332e-12,
+        "yaw_residual_Nm": 3.637978807091713e-12,
+        "mu_required_per_foot": [
+          0.5365259957489352,
+          0.2966686206271905
+        ],
+        "friction_ok": false
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": -0.3,
+      "known_coefficients": [
+        -50000.0,
+        0.0,
+        80000.0
+      ],
+      "status": "PARTIAL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 1.3515236787497997e-06,
+      "force_error_N": 3.7158315535634756e-07,
+      "first_moment_max_error_Nm": 2.322340151295066e-07,
+      "peak_pressure_error_Pa": 1.4551915228366852e-11,
+      "contact_area_error_m2": 4.440892098500626e-16,
+      "foot_normal_max_error_N": 0.0,
+      "hull_vertices_match": true,
+      "tangential": null,
+      "tangential_status_valid": false
+    },
+    {
+      "half_stagger_m": -0.3,
+      "known_coefficients": [
+        -40000.0,
+        -75000.0,
+        25000.0
+      ],
+      "status": "PARTIAL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 1.4269462553784251e-06,
+      "force_error_N": 2.555025275796652e-07,
+      "first_moment_max_error_Nm": 1.2044620234519243e-07,
+      "peak_pressure_error_Pa": 0.0,
+      "contact_area_error_m2": 0.0,
+      "foot_normal_max_error_N": 3.637978807091713e-12,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 0.0,
+        "yaw_residual_Nm": 3.637978807091713e-12,
+        "mu_required_per_foot": [
+          1.398942964038606,
+          0.2088231936887606
+        ],
+        "friction_ok": false
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": 0.0,
+      "known_coefficients": [
+        40000.0,
+        0.0,
+        0.0
+      ],
+      "status": "FULL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 2.50359838076644e-12,
+      "force_error_N": 0.0,
+      "first_moment_max_error_Nm": 3.412178730931451e-28,
+      "peak_pressure_error_Pa": 7.275957614183426e-12,
+      "contact_area_error_m2": 0.0,
+      "foot_normal_max_error_N": 1.4551915228366852e-11,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 0.0,
+        "yaw_residual_Nm": 3.637978807091713e-12,
+        "mu_required_per_foot": [
+          0.26654295350449947,
+          0.06155303030303032
+        ],
+        "friction_ok": true
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": 0.0,
+      "known_coefficients": [
+        38000.0,
+        22000.0,
+        -5000.0
+      ],
+      "status": "FULL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 3.637978807091713e-12,
+      "force_error_N": 0.0,
+      "first_moment_max_error_Nm": 0.0,
+      "peak_pressure_error_Pa": 0.0,
+      "contact_area_error_m2": 0.0,
+      "foot_normal_max_error_N": 0.0,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 0.0,
+        "yaw_residual_Nm": 0.0,
+        "mu_required_per_foot": [
+          0.2635871713515277,
+          0.0705168419387524
+        ],
+        "friction_ok": true
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": 0.0,
+      "known_coefficients": [
+        20000.0,
+        45000.0,
+        32000.0
+      ],
+      "status": "PARTIAL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 7.275957614183426e-12,
+      "force_error_N": 5.820766091346741e-11,
+      "first_moment_max_error_Nm": 2.9103830456733704e-11,
+      "peak_pressure_error_Pa": 1.4551915228366852e-11,
+      "contact_area_error_m2": 0.0,
+      "foot_normal_max_error_N": 5.820766091346741e-11,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 0.0,
+        "yaw_residual_Nm": 7.275957614183426e-12,
+        "mu_required_per_foot": [
+          1.3716821573039732,
+          0.12846071596060707
+        ],
+        "friction_ok": false
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": 0.0,
+      "known_coefficients": [
+        -15000.0,
+        60000.0,
+        -40000.0
+      ],
+      "status": "PARTIAL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 1.3760654837824404e-07,
+      "force_error_N": 7.027119863778353e-08,
+      "first_moment_max_error_Nm": 5.842593964189291e-08,
+      "peak_pressure_error_Pa": 0.0,
+      "contact_area_error_m2": 0.0,
+      "foot_normal_max_error_N": 5.4569682106375694e-12,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 3.637978807091713e-12,
+        "yaw_residual_Nm": 3.637978807091713e-12,
+        "mu_required_per_foot": [
+          0.38094579569112624,
+          1.4259304498469574
+        ],
+        "friction_ok": false
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": 0.0,
+      "known_coefficients": [
+        -50000.0,
+        0.0,
+        80000.0
+      ],
+      "status": "PARTIAL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 4.3655745685100555e-11,
+      "force_error_N": 0.0,
+      "first_moment_max_error_Nm": 1.5604392878449821e-12,
+      "peak_pressure_error_Pa": 0.0,
+      "contact_area_error_m2": 0.0,
+      "foot_normal_max_error_N": 1.4551915228366852e-11,
+      "hull_vertices_match": true,
+      "tangential": null,
+      "tangential_status_valid": false
+    },
+    {
+      "half_stagger_m": 0.0,
+      "known_coefficients": [
+        -40000.0,
+        -75000.0,
+        25000.0
+      ],
+      "status": "PARTIAL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 6.849586497992277e-08,
+      "force_error_N": 1.4362740330398083e-08,
+      "first_moment_max_error_Nm": 1.2056261766701937e-08,
+      "peak_pressure_error_Pa": 1.4551915228366852e-11,
+      "contact_area_error_m2": 2.220446049250313e-16,
+      "foot_normal_max_error_N": 7.275957614183426e-12,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 4.067383956680332e-12,
+        "yaw_residual_Nm": 3.637978807091713e-12,
+        "mu_required_per_foot": [
+          4.8520675259671755,
+          0.2002749901237145
+        ],
+        "friction_ok": false
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": 0.3,
+      "known_coefficients": [
+        40000.0,
+        0.0,
+        0.0
+      ],
+      "status": "FULL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 3.1552081198972084e-12,
+      "force_error_N": 0.0,
+      "first_moment_max_error_Nm": 3.637978807091713e-12,
+      "peak_pressure_error_Pa": 0.0,
+      "contact_area_error_m2": 0.0,
+      "foot_normal_max_error_N": 2.9103830456733704e-11,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 0.0,
+        "yaw_residual_Nm": 7.275957614183426e-12,
+        "mu_required_per_foot": [
+          0.2493188736994134,
+          0.09665430067816091
+        ],
+        "friction_ok": true
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": 0.3,
+      "known_coefficients": [
+        38000.0,
+        22000.0,
+        -5000.0
+      ],
+      "status": "PARTIAL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 6.402842700481415e-10,
+      "force_error_N": 1.4551915228366852e-09,
+      "first_moment_max_error_Nm": 2.1100277081131935e-09,
+      "peak_pressure_error_Pa": 2.9103830456733704e-11,
+      "contact_area_error_m2": 0.0,
+      "foot_normal_max_error_N": 2.9103830456733704e-11,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 7.499885442698834e-12,
+        "yaw_residual_Nm": 3.637978807091713e-12,
+        "mu_required_per_foot": [
+          0.2254163530882254,
+          0.11377908515134566
+        ],
+        "friction_ok": true
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": 0.3,
+      "known_coefficients": [
+        20000.0,
+        45000.0,
+        32000.0
+      ],
+      "status": "PARTIAL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 2.9103830456733704e-11,
+      "force_error_N": 0.0,
+      "first_moment_max_error_Nm": 1.4551915228366852e-11,
+      "peak_pressure_error_Pa": 1.4551915228366852e-11,
+      "contact_area_error_m2": 0.0,
+      "foot_normal_max_error_N": 1.4551915228366852e-11,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 0.0,
+        "yaw_residual_Nm": 3.637978807091713e-12,
+        "mu_required_per_foot": [
+          0.7250649834485816,
+          0.17160664845333445
+        ],
+        "friction_ok": false
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": 0.3,
+      "known_coefficients": [
+        -15000.0,
+        60000.0,
+        -40000.0
+      ],
+      "status": "PARTIAL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 1.3376848073676229e-08,
+      "force_error_N": 3.230525180697441e-09,
+      "first_moment_max_error_Nm": 2.153683453798294e-09,
+      "peak_pressure_error_Pa": 0.0,
+      "contact_area_error_m2": 4.440892098500626e-16,
+      "foot_normal_max_error_N": 1.4551915228366852e-11,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 0.0,
+        "yaw_residual_Nm": 3.637978807091713e-12,
+        "mu_required_per_foot": [
+          0.286477426616168,
+          12.636495864598228
+        ],
+        "friction_ok": false
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": 0.3,
+      "known_coefficients": [
+        -50000.0,
+        0.0,
+        80000.0
+      ],
+      "status": "PARTIAL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 1.3516037142835557e-06,
+      "force_error_N": 3.7155405152589083e-07,
+      "first_moment_max_error_Nm": 2.321903593838215e-07,
+      "peak_pressure_error_Pa": 1.4551915228366852e-11,
+      "contact_area_error_m2": 0.0,
+      "foot_normal_max_error_N": 0.0,
+      "hull_vertices_match": true,
+      "tangential": null,
+      "tangential_status_valid": false
+    },
+    {
+      "half_stagger_m": 0.3,
+      "known_coefficients": [
+        -40000.0,
+        -75000.0,
+        25000.0
+      ],
+      "status": "PARTIAL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 4.3655745685100555e-11,
+      "force_error_N": 1.4551915228366852e-11,
+      "first_moment_max_error_Nm": 0.0,
+      "peak_pressure_error_Pa": 0.0,
+      "contact_area_error_m2": 4.440892098500626e-16,
+      "foot_normal_max_error_N": 1.4551915228366852e-11,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 3.637978807091713e-12,
+        "yaw_residual_Nm": 3.637978807091713e-12,
+        "mu_required_per_foot": [
+          68.05981343782743,
+          0.21754838235187746
+        ],
+        "friction_ok": false
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": 0.6,
+      "known_coefficients": [
+        40000.0,
+        0.0,
+        0.0
+      ],
+      "status": "FULL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 3.0379971478610634e-12,
+      "force_error_N": 0.0,
+      "first_moment_max_error_Nm": 7.275957614183426e-12,
+      "peak_pressure_error_Pa": 0.0,
+      "contact_area_error_m2": 0.0,
+      "foot_normal_max_error_N": 2.9103830456733704e-11,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 7.499885442698834e-12,
+        "yaw_residual_Nm": 0.0,
+        "mu_required_per_foot": [
+          0.22289315327975684,
+          0.12029409661924426
+        ],
+        "friction_ok": true
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": 0.6,
+      "known_coefficients": [
+        38000.0,
+        22000.0,
+        -5000.0
+      ],
+      "status": "PARTIAL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 8.549250196665525e-10,
+      "force_error_N": 1.7462298274040222e-09,
+      "first_moment_max_error_Nm": 2.6047928258776665e-09,
+      "peak_pressure_error_Pa": 0.0,
+      "contact_area_error_m2": 0.0,
+      "foot_normal_max_error_N": 0.0,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 3.637978807091713e-12,
+        "yaw_residual_Nm": 7.275957614183426e-12,
+        "mu_required_per_foot": [
+          0.19535306499441538,
+          0.161156988166647
+        ],
+        "friction_ok": true
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": 0.6,
+      "known_coefficients": [
+        20000.0,
+        45000.0,
+        32000.0
+      ],
+      "status": "PARTIAL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 2.1827872842550278e-11,
+      "force_error_N": 0.0,
+      "first_moment_max_error_Nm": 1.4551915228366852e-11,
+      "peak_pressure_error_Pa": 1.4551915228366852e-11,
+      "contact_area_error_m2": 4.440892098500626e-16,
+      "foot_normal_max_error_N": 1.4551915228366852e-11,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 7.275957614183426e-12,
+        "yaw_residual_Nm": 7.275957614183426e-12,
+        "mu_required_per_foot": [
+          0.44084991355241704,
+          0.21147577156338437
+        ],
+        "friction_ok": true
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": 0.6,
+      "known_coefficients": [
+        -15000.0,
+        60000.0,
+        -40000.0
+      ],
+      "status": "PARTIAL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 1.6158392099896446e-06,
+      "force_error_N": 3.1254603527486324e-07,
+      "first_moment_max_error_Nm": 6.315531209111214e-08,
+      "peak_pressure_error_Pa": 2.9103830456733704e-11,
+      "contact_area_error_m2": 0.0,
+      "foot_normal_max_error_N": 5.820766091346741e-11,
+      "hull_vertices_match": true,
+      "tangential": {
+        "force_residual_N": 0.0,
+        "yaw_residual_Nm": 0.0,
+        "mu_required_per_foot": [
+          0.21902702169481672,
+          5373.792484987022
+        ],
+        "friction_ok": false
+      },
+      "tangential_status_valid": true
+    },
+    {
+      "half_stagger_m": 0.6,
+      "known_coefficients": [
+        -50000.0,
+        0.0,
+        80000.0
+      ],
+      "status": "PARTIAL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 2.1827872842550278e-10,
+      "force_error_N": 1.4551915228366852e-11,
+      "first_moment_max_error_Nm": 7.275957614183426e-12,
+      "peak_pressure_error_Pa": 1.4551915228366852e-11,
+      "contact_area_error_m2": 0.0,
+      "foot_normal_max_error_N": 0.0,
+      "hull_vertices_match": true,
+      "tangential": null,
+      "tangential_status_valid": false
+    },
+    {
+      "half_stagger_m": 0.6,
+      "known_coefficients": [
+        -40000.0,
+        -75000.0,
+        25000.0
+      ],
+      "status": "PARTIAL_CONTACT",
+      "coefficient_max_error_Pa_or_Pa_per_m": 4.001776687800884e-11,
+      "force_error_N": 1.4551915228366852e-11,
+      "first_moment_max_error_Nm": 1.4551915228366852e-11,
+      "peak_pressure_error_Pa": 0.0,
+      "contact_area_error_m2": 4.440892098500626e-16,
+      "foot_normal_max_error_N": 1.4551915228366852e-11,
+      "hull_vertices_match": true,
+      "tangential": null,
+      "tangential_status_valid": false
+    }
+  ]
+}

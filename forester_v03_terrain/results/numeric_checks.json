@@ -1,0 +1,16 @@
+{
+  "base_spec_sha256": "aebe4e6afeab686f76e41979baea80f44e61c1272ab8d27c92d8e6b631b0acce",
+  "terrain_spec_sha256": "fb9c8d942fb07354924a16ffb434a00d54263f7569b90d9db9126ae4d5750992",
+  "evaluated_candidates": 33996,
+  "evaluated_load_cases": 1163950,
+  "foundation_solves": 1163950,
+  "ground_force_max_residual_N": 4.177825758233666E-6,
+  "ground_moment_max_residual_Nm": 8.485060112464264E-6,
+  "tree_force_max_residual_N": 1.9326762412674725E-12,
+  "tree_moment_max_residual_Nm": 3.637978807091713E-11,
+  "capture_cg_change_tree_moment_max_difference_Nm": 3.183231456205249E-12,
+  "capture_cg_change_pressure_max_difference_kPa": 1.4210854715202004E-13,
+  "ik_length_max_residual_m": 1.7763568394002505E-15,
+  "checks_pass": true,
+  "scope": "Equation consistency, not physical validation"
+}

@@ -1,0 +1,65 @@
+{
+  "report": "report/forester_10m_v03_terrain_report.pdf",
+  "report_sha256": "9302f275ca3323bfb830397833eb45788dff5110ea7436128fdf9e78303eb4f0",
+  "report_bytes": 656154,
+  "pages": 6,
+  "terrain_spec_sha256": "fb9c8d942fb07354924a16ffb434a00d54263f7569b90d9db9126ae4d5750992",
+  "base_spec_sha256": "aebe4e6afeab686f76e41979baea80f44e61c1272ab8d27c92d8e6b631b0acce",
+  "selected_poses_sha256": "1dc4ba64fbfba50afddea66bceffb50d33e9192c734b0a3cbf65a621c2a06e86",
+  "inputs_sha256": {
+    "terrain_spec.json": "fb9c8d942fb07354924a16ffb434a00d54263f7569b90d9db9126ae4d5750992",
+    "base_machine_spec.json": "aebe4e6afeab686f76e41979baea80f44e61c1272ab8d27c92d8e6b631b0acce",
+    "sources.json": "b6a2eb8c19d826cc3ea29f05c18f336e902a9cd8aebe46f8a53e40cd7fb29c38",
+    "results/baseline_summary.json": "2798b52f0031241e1501da9155f68954fb081a410691e11cc02f32a0469c4c2d",
+    "results/mass_envelope.json": "4e1809712677dc9d5874a53f6b150cfd93845df55ccbbec4a59cae3e576ef720",
+    "results/flat_model_and_stance_comparison.json": "d2c1f76059a34fbebb01712d30821313b4fb60ccbfdbf4e2216c748f09fa943c",
+    "results/selected_poses.json": "1dc4ba64fbfba50afddea66bceffb50d33e9192c734b0a3cbf65a621c2a06e86",
+    "results/selected_trajectories.json": "6c14b4d79a5567977b7f63859f5502235c880a115cfd1234ceb865263ba12702",
+    "results/selected_joint_demands.json": "2fa02c6c4ed14ded0189afcb7d7f9ee5915b7c21a5e5bf0d2d92d696d7037839",
+    "results/gripper_clamp_requirement.json": "aa82a562a05b167a98b08dcabeb9a4b735f963d7021d01f9589e08ee5fc24956",
+    "results/independent_contact_review.json": "4d0655652d3f104da6f04b4cf7f6356de019dbf15f186f26de0d2ba707695620",
+    "results/independent_terrain_review.json": "d912ace3a47b018ab424d69a7e7085da833580d4fa78021877ef618240945a67",
+    "results/saw_foot_slope_precheck.json": "c722750516ca90d8d9f9e9867286c63b407283844d251d0a49872aaa531653fd",
+    "cad/selected_geometry_review.json": "860cbf20fec3b5b9341e55156bc2dffc14d2627a17951ff68e8c8160f2abe5c4"
+  },
+  "figures_sha256": {
+    "cad/terrain_X5_capture.png": "6786729b25566acf902fbb6361f9cdb5ac2c85aa382f56df244cfa5983004a22",
+    "cad/terrain_X10_collision.png": "14a974bf5edec8c6ee7bf357f7560defc1d58902e9d621d85da2f25924a21945",
+    "report/figures/pressure_comparison.png": "c1326c17874d2f2383d3054a2105689bab9dfc33c51803d73cba46d43c7480ea",
+    "report/figures/pressure_footprints.png": "76e62ea5e12908525dc45a47f4330d04cc5fe37bbc81eea41880d7fd8a2177b7",
+    "report/figures/slope_pressure.png": "5db9cc020aff4f3738212b7eca1da225cb2cf2b35f7b8f5c5e99189eff0df4ae",
+    "report/figures/mass_pressure_branches.png": "101935bca16a061525544dcf186b65ce5b946829f8377768c136388949cb0518"
+  },
+  "visual_review": {
+    "rendered_with": "PyMuPDF / fitz, 1.2x previews",
+    "pages_inspected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "final_changed_pages_reinspected": [
+      3,
+      6
+    ],
+    "text_spans_outside_page": [],
+    "replacement_glyphs": 0,
+    "footer_present_on_every_page": true,
+    "standalone_CAD_status_wording": true,
+    "notes": "Данные, таблицы, четыре графика и две финальные CAD-иллюстрации осмотрены. Таблица уклонов явно относится к выбранным проверенным парам, а не ко всем коллизиям."
+  },
+  "scope_checks": {
+    "numerical_constraints_separate_from_selected_CAD_review": true,
+    "continuous_motion_not_claimed": true,
+    "flat_mass_scan_not_extrapolated_to_slopes": true,
+    "scan_ceiling_1000kg_not_reported_as_operational_capacity": true,
+    "mission_800kg_DBH30cm_H22m_filters_retained": true,
+    "grip_resultant_budget_not_confused_with_jaw_normal_force": true,
+    "conditional_784kg_clamp_limit_not_applied_in_optimization": true,
+    "large_saw_collision_discontinuity_explained": true,
+    "tree_release_on_slope_not_validated": true
+  },
+  "status": "Оформление и согласованность окончательных исходных снимков проверены; это предварительное инженерное дополнение."
+}

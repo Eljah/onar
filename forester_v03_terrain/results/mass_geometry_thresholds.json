@@ -1,0 +1,33 @@
+{
+  "rows": [
+    {
+      "height_m": 12,
+      "small_saw_dbh_threshold_m": 0.26666666666666666,
+      "small_saw_upper_tree_mass_threshold_kg": 435.6341812977846,
+      "upper_mass_at_dbh_0p30_kg": 551.3495107050086,
+      "mission_size_mass_filter_kg": 551.3495107050086
+    },
+    {
+      "height_m": 16,
+      "small_saw_dbh_threshold_m": 0.26666666666666666,
+      "small_saw_upper_tree_mass_threshold_kg": 580.8455750637129,
+      "upper_mass_at_dbh_0p30_kg": 735.1326809400115,
+      "mission_size_mass_filter_kg": 735.1326809400115
+    },
+    {
+      "height_m": 20,
+      "small_saw_dbh_threshold_m": 0.26666666666666666,
+      "small_saw_upper_tree_mass_threshold_kg": 726.0569688296409,
+      "upper_mass_at_dbh_0p30_kg": 918.9158511750144,
+      "mission_size_mass_filter_kg": 800
+    },
+    {
+      "height_m": 22,
+      "small_saw_dbh_threshold_m": 0.26666666666666666,
+      "small_saw_upper_tree_mass_threshold_kg": 798.6626657126051,
+      "upper_mass_at_dbh_0p30_kg": 1010.8074362925158,
+      "mission_size_mass_filter_kg": 800
+    }
+  ],
+  "note": "Upper tree mass model; this is a saw-selection and mission-filter boundary, not a mechanical load rating."
+}

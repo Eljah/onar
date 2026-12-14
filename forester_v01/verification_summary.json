@@ -1,0 +1,11 @@
+{
+  "status": "Conceptual CAD and quasi-static screening completed; full ground laydown not reached",
+  "cad": "OpenCascade solid validity, STEP roundtrip and FreeCAD reopen checks executed; see cad/validation.json and cad/freecad_validation.json",
+  "geometry": "Selected static intersection checks at0,45,90degrees executed after fixing saw stowage; see cad/selected_geometry_review.json. All-pairs and swept-motion collision checks are not complete.",
+  "mass": "RHS steel volume reconciled with allocated fractions of link budgets; equipment uses assigned budgets, not solid enclosure density. See cad/rhs_steel_mass.csv.",
+  "mechanics": "Java calculation executed against the recorded SHA-256 of design_spec.json; force, moment and inverse-kinematics residuals checked. See results/numerical_checks.json.",
+  "java_build": "Compiled to class format61 using source17/target17 and executed on OpenJDK21. Maven is configured but was unavailable in the runtime.",
+  "viewer": "Standalone embedded CAD meshes and precomputed results; mesh triangle indices and JavaScript syntax checked. Local browser render was not verified because no working Chromium executable was available. Static CAD image and numeric table are included as fallback when WebGL is unavailable.",
+  "report": "PDF uses computed data and CAD renders; page rendering and visual inspection are performed before delivery.",
+  "not_solved": ["complete ground placement", "walking and one-foot balance", "all joint axes and motion limits", "structural FEA and fatigue", "hydraulic sizing and transients", "real soil and terrain contact", "cutting dynamics and full grip closure/feed trajectory", "forest spacing and navigation"]
+}

@@ -1,0 +1,289 @@
+{
+  "revision": "0.1-concept",
+  "date": "2026-12-14",
+  "units": "m, kg, N, rad; CAD export mm",
+  "note": "Concept mass budgets and assumed capacity targets, NOT certified ratings. Masses are assigned to equipment envelopes, not inferred from all solid envelope volumes.",
+  "robot_height_m": 10.0,
+  "gravity": 9.81,
+  "shoulders": [
+    [
+      0.0,
+      1.65,
+      7.2
+    ],
+    [
+      0.0,
+      -1.65,
+      7.2
+    ]
+  ],
+  "upper_arm_length_m": 3.0,
+  "forearm_length_m": 3.2,
+  "grip_s_m": [
+    2.6,
+    4.6
+  ],
+  "grip_midpoint_m": [
+    3.5,
+    0.0,
+    4.05
+  ],
+  "foot_centers_m": [
+    [
+      0.0,
+      1.8,
+      0.2
+    ],
+    [
+      0.0,
+      -1.8,
+      0.2
+    ]
+  ],
+  "foot_size_m": [
+    3.2,
+    1.8,
+    0.4
+  ],
+  "outrigger_pad_centers_m": [
+    [
+      3.2,
+      3.0,
+      0.1
+    ],
+    [
+      3.2,
+      -3.0,
+      0.1
+    ],
+    [
+      -3.2,
+      3.0,
+      0.1
+    ],
+    [
+      -3.2,
+      -3.0,
+      0.1
+    ]
+  ],
+  "outrigger_pad_size_m": [
+    1.4,
+    1.4,
+    0.2
+  ],
+  "initial_pad_size_m": [
+    1.0,
+    1.0,
+    0.2
+  ],
+  "support_half_extents_m": {
+    "feet": [
+      1.6,
+      2.7
+    ],
+    "outriggers": [
+      3.9,
+      3.7
+    ]
+  },
+  "pad_revision_note": "First 1m-square pad concept fails the assumed80kPa soil bearing target. Revised1.4m-square pads in final CAD, keeping2500kg total outrigger target mass as a budget to validate structurally.",
+  "saw": {
+    "blade_diameter_m": 1.45,
+    "hub_radius_m": 0.16,
+    "cut_diameter_target_m": 0.5,
+    "center_deployed_m": [
+      3.0575,
+      0.0,
+      0.45
+    ],
+    "center_stowed_m": [
+      1.35,
+      -1.8,
+      0.75
+    ],
+    "mass_kg": 2500,
+    "note": "Whole right-leg-mounted saw carriage, motor and guard mass budget; blade and housing are simplified geometry, cutting strength not verified.",
+    "geometry_diameter_bound_m": 0.565,
+    "cut_revision_note": "Final tree-axis offset0.4425m balances ideal hub and outer margins to32.5mm at0.500m cut diameter. Ideal disk/hub bound0.565m is not a real cutting rating. Stowed cassette moved forward to clear right ankle; local intersection checks required. Housing, runout, sweeps and cutting remain unverified."
+  },
+  "mass_groups": [
+    {
+      "name": "feet",
+      "mass_kg": 2500,
+      "center_m": [
+        0,
+        0,
+        0.2
+      ]
+    },
+    {
+      "name": "shins",
+      "mass_kg": 3500,
+      "center_m": [
+        0.15,
+        0,
+        1.7
+      ]
+    },
+    {
+      "name": "thighs",
+      "mass_kg": 3500,
+      "center_m": [
+        0.0,
+        0,
+        4.0
+      ]
+    },
+    {
+      "name": "pelvis",
+      "mass_kg": 2500,
+      "center_m": [
+        0,
+        0,
+        5.15
+      ]
+    },
+    {
+      "name": "torso",
+      "mass_kg": 1500,
+      "center_m": [
+        0,
+        0,
+        6.7
+      ]
+    },
+    {
+      "name": "powerpack",
+      "mass_kg": 4300,
+      "center_m": [
+        -0.8,
+        0,
+        4.7
+      ]
+    },
+    {
+      "name": "head_cab",
+      "mass_kg": 1000,
+      "center_m": [
+        0,
+        0,
+        9.0
+      ]
+    },
+    {
+      "name": "outriggers",
+      "mass_kg": 2500,
+      "center_m": [
+        0,
+        0,
+        1.1
+      ]
+    },
+    {
+      "name": "hydraulics_reserve",
+      "mass_kg": 1400,
+      "center_m": [
+        -0.2,
+        0,
+        4.8
+      ]
+    }
+  ],
+  "arm_mass_each_kg": {
+    "upper": 700,
+    "fore": 600,
+    "shoulder_drive": 350,
+    "elbow_drive": 150,
+    "head": 1300
+  },
+  "limits_assumed": {
+    "shoulder_moment_Nm": 400000,
+    "elbow_moment_Nm": 250000,
+    "grip_force_N": 100000,
+    "stability_factor_min": 1.5,
+    "dynamic_load_factor": 1.3,
+    "friction_mu": 0.45,
+    "ground_allowable_kPa": 80,
+    "delimb_feed_force_N": 30000
+  },
+  "tree": {
+    "form_factor": 0.45,
+    "green_density_kg_m3": 900,
+    "crown_mass_ratio_to_stem": 0.15,
+    "com_fraction_H": 0.38,
+    "butt_to_dbh_ratio": 1.2,
+    "sensitivity": {
+      "form_factor": [
+        0.4,
+        0.5
+      ],
+      "green_density_kg_m3": [
+        800,
+        1000
+      ],
+      "crown_mass_ratio_to_stem": [
+        0.1,
+        0.3
+      ],
+      "com_fraction_H": [
+        0.32,
+        0.45
+      ]
+    }
+  },
+  "tree_cases": [
+    {
+      "height_m": 15,
+      "dbh_m": 0.2
+    },
+    {
+      "height_m": 20,
+      "dbh_m": 0.3
+    },
+    {
+      "height_m": 25,
+      "dbh_m": 0.4
+    },
+    {
+      "height_m": 30,
+      "dbh_m": 0.5
+    },
+    {
+      "height_m": 35,
+      "dbh_m": 0.6
+    }
+  ],
+  "baseline_tree": {
+    "height_m": 25,
+    "dbh_m": 0.4
+  },
+  "analysis": {
+    "tilt_deg": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75,
+      90
+    ],
+    "tilt_step_deg": 1,
+    "slopes_deg": [
+      0,
+      5,
+      10
+    ],
+    "horizontal_acceleration_m_s2": [
+      0,
+      0.5
+    ],
+    "wind_force_N": [
+      0,
+      5000
+    ],
+    "wind_point_fraction_H": 0.75,
+    "lowering_midpoint_z_target_m": 1.5
+  },
+  "render_note": "Tree taper and crown are schematic; tree mass and CG come from declared reduced model. No walking, structural FEA, terrain sinkage or cutter dynamics are solved."
+}
