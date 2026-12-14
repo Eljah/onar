@@ -1,0 +1,548 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="onar_v15">
+  <link name="pelvis">
+    <visual>
+      <origin xyz="0 0 0" />
+      <geometry>
+        <box size="1.1 1.45 1" />
+      </geometry>
+      <material name="pelvismat1">
+        <color rgba="0.07 0.38 0.39 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="imu" />
+  <link name="left_hip_pitch" />
+  <link name="left_hip_roll" />
+  <link name="left_hip_yaw">
+    <visual>
+      <origin xyz="-0 -0 -1.25" />
+      <geometry>
+        <box size="0.42 0.42 2.5" />
+      </geometry>
+      <material name="left_hip_yawmat1">
+        <color rgba="0.07 0.38 0.39 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="left_knee_pitch">
+    <visual>
+      <origin xyz="-0 -0 -1.25" />
+      <geometry>
+        <box size="0.38 0.38 2.5" />
+      </geometry>
+      <material name="left_knee_pitchmat1">
+        <color rgba="0.07 0.38 0.39 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="left_ankle_yaw" />
+  <link name="left_ankle_pitch" />
+  <link name="left_foot">
+    <visual>
+      <origin xyz="-0 -0 -0.3" />
+      <geometry>
+        <box size="3.1 1.07 0.4" />
+      </geometry>
+      <material name="left_footmat1">
+        <color rgba="0.07 0.38 0.39 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="right_hip_pitch" />
+  <link name="right_hip_roll" />
+  <link name="right_hip_yaw">
+    <visual>
+      <origin xyz="-0 -0 -1.25" />
+      <geometry>
+        <box size="0.42 0.42 2.5" />
+      </geometry>
+      <material name="right_hip_yawmat1">
+        <color rgba="0.07 0.38 0.39 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="right_knee_pitch">
+    <visual>
+      <origin xyz="-0 -0 -1.25" />
+      <geometry>
+        <box size="0.38 0.38 2.5" />
+      </geometry>
+      <material name="right_knee_pitchmat1">
+        <color rgba="0.07 0.38 0.39 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="right_ankle_yaw" />
+  <link name="right_ankle_pitch" />
+  <link name="right_foot">
+    <visual>
+      <origin xyz="-0 -0 -0.3" />
+      <geometry>
+        <box size="3.1 1.07 0.4" />
+      </geometry>
+      <material name="right_footmat1">
+        <color rgba="0.07 0.38 0.39 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="chest">
+    <visual>
+      <origin xyz="-0.2 0 1.4" />
+      <geometry>
+        <box size="1.4 1.55 3" />
+      </geometry>
+      <material name="chestmat1">
+        <color rgba="0.07 0.38 0.39 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="left_shoulder_pitch" />
+  <link name="left_shoulder_roll" />
+  <link name="left_shoulder_yaw">
+    <visual>
+      <origin xyz="-0 -0 -0.925" />
+      <geometry>
+        <box size="0.36 0.36 1.85" />
+      </geometry>
+      <material name="left_shoulder_yawmat1">
+        <color rgba="0.07 0.38 0.39 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="left_elbow_pitch">
+    <visual>
+      <origin xyz="-0 -0 -0.975" />
+      <geometry>
+        <box size="0.29 0.29 1.95" />
+      </geometry>
+      <material name="left_elbow_pitchmat1">
+        <color rgba="0.07 0.38 0.39 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="left_wrist_yaw" />
+  <link name="left_wrist_roll" />
+  <link name="left_hand" />
+  <link name="left_hand_mount">
+    <visual>
+      <origin xyz="0.16 -0.31 0" />
+      <geometry>
+        <box size="0.22 0.68 0.24" />
+      </geometry>
+      <material name="left_hand_mountmat1">
+        <color rgba="1 .56 .05 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.11 -0.6 0" />
+      <geometry>
+        <box size="0.1 0.45 0.18" />
+      </geometry>
+      <material name="left_hand_mountmat2">
+        <color rgba="1 .56 .05 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.53 -0.6 0" />
+      <geometry>
+        <box size="0.1 0.45 0.18" />
+      </geometry>
+      <material name="left_hand_mountmat3">
+        <color rgba="1 .56 .05 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="right_shoulder_pitch" />
+  <link name="right_shoulder_roll" />
+  <link name="right_shoulder_yaw">
+    <visual>
+      <origin xyz="-0 -0 -0.925" />
+      <geometry>
+        <box size="0.36 0.36 1.85" />
+      </geometry>
+      <material name="right_shoulder_yawmat1">
+        <color rgba="0.07 0.38 0.39 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="right_elbow_pitch">
+    <visual>
+      <origin xyz="-0 -0 -0.975" />
+      <geometry>
+        <box size="0.29 0.29 1.95" />
+      </geometry>
+      <material name="right_elbow_pitchmat1">
+        <color rgba="0.07 0.38 0.39 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="right_wrist_yaw" />
+  <link name="right_wrist_roll" />
+  <link name="right_hand" />
+  <link name="right_hand_mount">
+    <visual>
+      <origin xyz="0.16 0.31 0" />
+      <geometry>
+        <box size="0.22 0.68 0.24" />
+      </geometry>
+      <material name="right_hand_mountmat1">
+        <color rgba="1 .56 .05 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.11 0.6 0" />
+      <geometry>
+        <box size="0.1 0.45 0.18" />
+      </geometry>
+      <material name="right_hand_mountmat2">
+        <color rgba="1 .56 .05 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.53 0.6 0" />
+      <geometry>
+        <box size="0.1 0.45 0.18" />
+      </geometry>
+      <material name="right_hand_mountmat3">
+        <color rgba="1 .56 .05 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="neck_yaw" />
+  <link name="neck_roll" />
+  <link name="head">
+    <visual>
+      <origin xyz="0 0 0.775" />
+      <geometry>
+        <box size="1.15 1.1 1.55" />
+      </geometry>
+      <material name="headmat1">
+        <color rgba="0.07 0.38 0.39 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="imu_frame" type="fixed">
+    <parent link="pelvis" />
+    <child link="imu" />
+    <origin xyz="0 0 0" />
+  </joint>
+  <joint name="left_ankle_roll" type="revolute">
+    <parent link="left_ankle_pitch" />
+    <child link="left_foot" />
+    <origin xyz="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="left_ankle_pitch" type="revolute">
+    <parent link="left_ankle_yaw" />
+    <child link="left_ankle_pitch" />
+    <origin xyz="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="left_ankle_yaw" type="revolute">
+    <parent link="left_knee_pitch" />
+    <child link="left_ankle_yaw" />
+    <origin xyz="-0 -0 -2.5" />
+    <axis xyz="0 0 1" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="left_knee_pitch" type="revolute">
+    <parent link="left_hip_yaw" />
+    <child link="left_knee_pitch" />
+    <origin xyz="-0 -0 -2.5" />
+    <axis xyz="-0 -1 -0" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="left_hip_yaw" type="revolute">
+    <parent link="left_hip_roll" />
+    <child link="left_hip_yaw" />
+    <origin xyz="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="left_hip_roll" type="revolute">
+    <parent link="left_hip_pitch" />
+    <child link="left_hip_roll" />
+    <origin xyz="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="left_hip_pitch" type="revolute">
+    <parent link="pelvis" />
+    <child link="left_hip_pitch" />
+    <origin xyz="0 0.43 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="right_ankle_roll" type="revolute">
+    <parent link="right_ankle_pitch" />
+    <child link="right_foot" />
+    <origin xyz="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="right_ankle_pitch" type="revolute">
+    <parent link="right_ankle_yaw" />
+    <child link="right_ankle_pitch" />
+    <origin xyz="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="right_ankle_yaw" type="revolute">
+    <parent link="right_knee_pitch" />
+    <child link="right_ankle_yaw" />
+    <origin xyz="-0 -0 -2.5" />
+    <axis xyz="0 0 1" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="right_knee_pitch" type="revolute">
+    <parent link="right_hip_yaw" />
+    <child link="right_knee_pitch" />
+    <origin xyz="-0 -0 -2.5" />
+    <axis xyz="-0 -1 -0" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="right_hip_yaw" type="revolute">
+    <parent link="right_hip_roll" />
+    <child link="right_hip_yaw" />
+    <origin xyz="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="right_hip_roll" type="revolute">
+    <parent link="right_hip_pitch" />
+    <child link="right_hip_roll" />
+    <origin xyz="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="right_hip_pitch" type="revolute">
+    <parent link="pelvis" />
+    <child link="right_hip_pitch" />
+    <origin xyz="-0 -0.43 -0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="left_hand_mount_frame" type="fixed">
+    <parent link="left_hand" />
+    <child link="left_hand_mount" />
+    <origin xyz="0 0 0" />
+  </joint>
+  <joint name="left_wrist_pitch" type="revolute">
+    <parent link="left_wrist_roll" />
+    <child link="left_hand" />
+    <origin xyz="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="left_wrist_roll" type="revolute">
+    <parent link="left_wrist_yaw" />
+    <child link="left_wrist_roll" />
+    <origin xyz="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <link name="stage1">
+    <visual>
+      <origin xyz="0 0 0.9" />
+      <geometry>
+        <box size="0.26 0.26 1.8" />
+      </geometry>
+      <material name="stage1mat1">
+        <color rgba="0.07 0.38 0.39 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="extension_stage1" type="prismatic">
+    <parent link="left_elbow_pitch" />
+    <child link="stage1" />
+    <origin xyz="-0 -0 -1.95" />
+    <axis xyz="-0 -0 -1" />
+    <limit lower="0" upper="1.4000000000000001" effort="0" velocity="0" />
+  </joint>
+  <link name="stage2">
+    <visual>
+      <origin xyz="0 0 0.9" />
+      <geometry>
+        <box size="0.22 0.22 1.8" />
+      </geometry>
+      <material name="stage2mat1">
+        <color rgba="0.07 0.38 0.39 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="extension_stage2" type="prismatic">
+    <parent link="stage1" />
+    <child link="stage2" />
+    <origin xyz="0 0 0" />
+    <axis xyz="-0 -0 -1" />
+    <limit lower="0" upper="1.4000000000000001" effort="0" velocity="0" />
+  </joint>
+  <link name="slide">
+    <visual>
+      <origin xyz="0 0 0.9" />
+      <geometry>
+        <box size="0.18 0.18 1.8" />
+      </geometry>
+      <material name="slidemat1">
+        <color rgba="0.07 0.38 0.39 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="extension_slide" type="prismatic">
+    <parent link="stage2" />
+    <child link="slide" />
+    <origin xyz="0 0 0" />
+    <axis xyz="-0 -0 -1" />
+    <limit lower="0" upper="1.4000000000000001" effort="0" velocity="0" />
+  </joint>
+  <joint name="left_wrist_yaw" type="revolute">
+    <parent link="slide" />
+    <child link="left_wrist_yaw" />
+    <origin xyz="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="left_elbow_pitch" type="revolute">
+    <parent link="left_shoulder_yaw" />
+    <child link="left_elbow_pitch" />
+    <origin xyz="-0 -0 -1.85" />
+    <axis xyz="-0 -1 -0" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="left_shoulder_yaw" type="revolute">
+    <parent link="left_shoulder_roll" />
+    <child link="left_shoulder_yaw" />
+    <origin xyz="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="left_shoulder_roll" type="revolute">
+    <parent link="left_shoulder_pitch" />
+    <child link="left_shoulder_roll" />
+    <origin xyz="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="left_shoulder_pitch" type="revolute">
+    <parent link="chest" />
+    <child link="left_shoulder_pitch" />
+    <origin xyz="0 1.055 2.3" />
+    <axis xyz="0 1 0" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="right_hand_mount_frame" type="fixed">
+    <parent link="right_hand" />
+    <child link="right_hand_mount" />
+    <origin xyz="0 0 0" />
+  </joint>
+  <joint name="right_wrist_pitch" type="revolute">
+    <parent link="right_wrist_roll" />
+    <child link="right_hand" />
+    <origin xyz="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="right_wrist_roll" type="revolute">
+    <parent link="right_wrist_yaw" />
+    <child link="right_wrist_roll" />
+    <origin xyz="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="right_wrist_yaw" type="revolute">
+    <parent link="right_elbow_pitch" />
+    <child link="right_wrist_yaw" />
+    <origin xyz="-0 -0 -1.95" />
+    <axis xyz="0 0 1" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="right_elbow_pitch" type="revolute">
+    <parent link="right_shoulder_yaw" />
+    <child link="right_elbow_pitch" />
+    <origin xyz="-0 -0 -1.85" />
+    <axis xyz="-0 -1 -0" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="right_shoulder_yaw" type="revolute">
+    <parent link="right_shoulder_roll" />
+    <child link="right_shoulder_yaw" />
+    <origin xyz="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="right_shoulder_roll" type="revolute">
+    <parent link="right_shoulder_pitch" />
+    <child link="right_shoulder_roll" />
+    <origin xyz="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="right_shoulder_pitch" type="revolute">
+    <parent link="chest" />
+    <child link="right_shoulder_pitch" />
+    <origin xyz="0 -1.055 2.3" />
+    <axis xyz="0 1 0" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="neck_pitch" type="revolute">
+    <parent link="neck_roll" />
+    <child link="head" />
+    <origin xyz="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="neck_roll" type="revolute">
+    <parent link="neck_yaw" />
+    <child link="neck_roll" />
+    <origin xyz="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="neck_yaw" type="revolute">
+    <parent link="chest" />
+    <child link="neck_yaw" />
+    <origin xyz="0 0 2.9" />
+    <axis xyz="0 0 1" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <joint name="waist_yaw" type="revolute">
+    <parent link="pelvis" />
+    <child link="chest" />
+    <origin xyz="0 0 0.5" />
+    <axis xyz="0 0 1" />
+    <limit lower="-6.284" upper="6.284" effort="0" velocity="0" />
+  </joint>
+  <link name="carriage" />
+  <joint name="carriage_stroke" type="prismatic">
+    <parent link="right_foot" />
+    <child link="carriage" />
+    <origin xyz="0.65 -0.44 -0.31" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="4.2" effort="0" velocity="0" />
+  </joint>
+  <link name="feed" />
+  <joint name="feed_stroke" type="prismatic">
+    <parent link="carriage" />
+    <child link="feed" />
+    <origin xyz="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="0" upper="4.2" effort="0" velocity="0" />
+  </joint>
+  <link name="disc">
+    <visual>
+      <geometry>
+        <cylinder radius=".32" length=".04" />
+      </geometry>
+    </visual>
+  </link>
+  <joint name="height" type="prismatic">
+    <parent link="feed" />
+    <child link="disc" />
+    <origin xyz="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="4.2" effort="0" velocity="0" />
+  </joint>
+</robot>
