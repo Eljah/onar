@@ -1,0 +1,42 @@
+# Onar / FORESTER-10
+
+Проект 10-метрового антропоморфного робота-лесоруба для соснового леса. Актуальная компоновка — без аутриггеров: крупная циркулярная пила встроена в правую ногу, малая — в левую, обрабатывающие захваты расположены на обеих руках. Молодые деревья рассматриваются для захвата и управляемой укладки; крупные — для отдельного режима резания без удержания после отделения.
+
+**Актуальна [v03](forester_v03_terrain/README.md), 14 декабря 2026 года.** Она продолжает базовую компоновку v02 и исследует контакт стоп, перенос таза, разножку и уклоны: **13 направленных случаев уклона и 92 массовые точки**. Все три версии сохранены вместе с CAD, исходниками, расчётами, отчётами, изображениями и архивами.
+
+![Выбранная поза захвата на уклоне](forester_v03_terrain/cad/terrain_X5_capture.png)
+
+## Материалы
+
+| Версия | Содержание | Отчёт |
+|---|---|---|
+| [v03 — актуальная](forester_v03_terrain/README.md) | Уклоны, поиск поз, массовые сценарии, выбранные CAD-проверки | [PDF](forester_v03_terrain/report/forester_10m_v03_terrain_report.pdf) |
+| [v02 — базовая](forester_v02/README.md) | Компоновка без аутриггеров, развесовка, базовая CAD-сборка | [PDF](forester_v02/report/forester_10m_v02_report.pdf) |
+| [v01 — историческая](forester_v01/README.md) | Предыдущая итерация, сохранённая для прослеживаемости | [PDF](forester_v01/report/forester_10m_report.pdf) |
+
+**CAD:** [FreeCAD](forester_v02/cad/forester_10m_v02.FCStd), [STEP](forester_v02/cad/forester_10m_v02.step), [GLB](forester_v02/cad/forester_10m_v02.glb), [STL](forester_v02/cad/forester_10m_v02.stl), [инструкция по сценам v03](forester_v03_terrain/cad/README_CAD.md). [HTML-просмотрщик](forester_v02/viewer/forester_10m_v02_viewer.html) нужно скачать и открыть локально.
+
+**Изображения:** [общая компоновка](forester_v02/cad/forester_10m_isometric.png), [укладка на уклоне](forester_v03_terrain/cad/terrain_X5_placement.png), [отклонённая поза с коллизией](forester_v03_terrain/cad/terrain_X10_collision.png), [давление под стопами](forester_v03_terrain/report/figures/pressure_footprints.png).
+
+**Расчёт:** [формулы и методика](forester_v03_terrain/analysis/METHOD_RU.md), [пояснения](forester_v03_terrain/CALCULATION_NOTES_RU.md), [сводка уклонов](forester_v03_terrain/results/baseline_summary.json), [массовые сценарии CSV](forester_v03_terrain/results/mass_envelope.csv), [полные траектории JSON](forester_v03_terrain/results/selected_trajectories.json), [первичные источники](forester_v03_terrain/sources.json). Крупный файл траекторий удобнее скачать.
+
+## Запуск
+
+Нужна Java 17 или новее. Контрольный запуск из корня репозитория:
+
+```bash
+cd forester_v03_terrain
+java -jar analysis/target/forester-terrain-0.3.0.jar base_machine_spec.json terrain_spec.json rerun_checks checks
+```
+
+[Инструкция Java](forester_v03_terrain/analysis/README.md) содержит полный поиск, сборку и описание режимов; для Windows есть [run_analysis.cmd](forester_v03_terrain/run_analysis.cmd). Готовый JAR и исходники включены. Повторные результаты записывайте в отдельную папку: исходные `results` связаны с сохранёнными CAD-проверками и PDF. Скрипты CAD, графиков и отчётов находятся в соответствующих папках версий.
+
+## Границы результатов
+
+Это компоновочное и квазистатическое исследование с назначенными бюджетами массы, усилий и параметрами грунта. Возраст дерева не заменяет измерение его размеров и состояния. Массовый перебор не задаёт подтверждённую грузоподъёмность. Проверены отдельные CAD-позы; непрерывное движение, ходьба, прочность, реальные приводы и зажимы, лесной грунт и передача дерева на грунт требуют дальнейшей проверки. Результаты зависят от пилы, ствола, позы и уклона. Подробные ограничения находятся в отчётах и методике. Исторические предпосылки v01 не описывают текущую конфигурацию.
+
+## Комплект и целостность
+
+Архивы: [v03 complete — v02 + v03](archives/forester_10m_v03_complete.zip), [v02](archives/forester_10m_v02.zip), [v01](archives/forester_10m_v01.zip). [История исследования](research_history/README.md) поясняет промежуточные материалы; [input_reports](input_reports/) содержит полученные исходные PDF.
+
+[PUBLICATION_MANIFEST.json](PUBLICATION_MANIFEST.json) перечисляет относительные пути, размеры и SHA-256. Исходные **257 материалов** сохранены без изменения байтов; навигация, настройки Git и публикационный манифест добавлены отдельно. Исходные манифесты версий и [проверка полного архива](publication/forester_v03_archive_validation.json) также сохранены.
