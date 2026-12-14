@@ -4,6 +4,8 @@
 
 ## Новые исследования
 
+- [v08 · Лесная дорога шириной 3 м](forester_v08/README.md) — [габарит при отходе](forester_v08/cad/road.png), [расчёт зазоров](forester_v08/results/road.csv), [архив](archives/onar-v08.zip).
+
 - [v07 · Электропривод ног и ходьба на 20 и 50 м](forester_v07/README.md) — [CAD](forester_v07/cad/preview.png), [скорости](forester_v07/results/trip.csv), [архив](archives/onar-v07.zip).
 
 - [v06 · Ходьба со скоростью пешехода](forester_v06/README.md) — [сравнение электроприводов](forester_v06/results/fast_motor.csv), [скорость корпуса](forester_v06/results/speed.svg), [исходники и результаты](archives/onar-v06.zip).

@@ -1,0 +1,12 @@
+id=1 carry=0 Jmax=1.42001
+id=1 carry=1 Jmax=1.47343
+id=2 carry=0 Jmax=1.42199
+id=2 carry=1 Jmax=1.47475
+id=3 carry=0 Jmax=1.94860
+id=3 carry=1 Jmax=1.79331
+id=4 carry=0 Jmax=1.39721
+id=4 carry=1 Jmax=1.44718
+id=5 carry=0 Jmax=1.42774
+id=5 carry=1 Jmax=1.24548
+id=6 carry=0 Jmax=1.42001
+id=6 carry=1 Jmax=1.47347
