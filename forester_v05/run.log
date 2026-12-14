@@ -1,0 +1,27 @@
+pass0_ robot 20450.0 cylinders 3014.8999999999996
+case 0 Q 682.8 bank 448.0 power 219.9 avg 76.4 volume 82.6
+case 1 Q 886.8 bank 543.0 power 308.9 avg 106.7 volume 94.9
+pass1_ robot 22944.9 cylinders 3951.7
+case 0 Q 351.7 bank 231.4 power 103.3 avg 30.1 volume 103.0
+case 1 Q 458.4 bank 286.5 power 137.4 avg 38.7 volume 119.8
+pass2_ robot 23881.7 cylinders 3964.2999999999997
+case 0 Q 346.9 bank 228.5 power 99.6 avg 30.3 volume 104.2
+case 1 Q 462.4 bank 291.4 power 137.3 avg 38.8 volume 120.7
+pass3_ robot 23894.3 cylinders 3964.2999999999997
+case 0 Q 346.9 bank 228.4 power 99.7 avg 30.3 volume 104.2
+case 1 Q 462.3 bank 291.4 power 137.3 avg 38.8 volume 120.6
+pass4_ robot 23894.3 cylinders 3964.2999999999997
+case 0 Q 346.9 bank 228.4 power 99.7 avg 30.3 volume 104.2
+case 1 Q 462.3 bank 291.4 power 137.3 avg 38.8 volume 120.6
+pass5_ robot 23894.3 cylinders 3964.2999999999997
+case 0 Q 796.8 bank 518.9 power 241.5 avg 86.3 volume 96.1
+case 1 Q 1073.9 bank 677.4 power 338.4 avg 111.9 volume 112.1
+pass6_ robot 23894.3 cylinders 3964.2999999999997
+case 0 Q 489.7 bank 322.5 power 141.3 avg 45.1 volume 103.0
+case 1 Q 656.8 bank 414.1 power 197.1 avg 58.1 volume 119.4
+pass7_ robot 23894.3 cylinders 3964.2999999999997
+case 0 Q 406.1 bank 268.0 power 117.1 avg 36.2 volume 103.8
+case 1 Q 543.7 bank 342.7 power 162.0 avg 46.5 volume 120.2
+pass8_ robot 23894.3 cylinders 3964.2999999999997
+case 0 Q 283.5 bank 186.4 power 81.2 avg 24.2 volume 104.4
+case 1 Q 376.3 bank 237.1 power 111.5 avg 31.0 volume 120.9
