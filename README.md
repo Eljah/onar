@@ -4,6 +4,8 @@
 
 ## Новые исследования
 
+- [v06 · Ходьба со скоростью пешехода](forester_v06/README.md) — [сравнение электроприводов](forester_v06/results/fast_motor.csv), [скорость корпуса](forester_v06/results/speed.svg), [исходники и результаты](archives/onar-v06.zip).
+
 - [v05 · Гидропривод](forester_v05/README.md) — [габариты рычагов STEP](forester_v05/cad/linkages.step), [двигатели](forester_v05/cad/engine.step), [подбор цилиндров](forester_v05/results/pass4_actuators.csv), [архив](archives/onar-v05.zip).
 - [v04 · Ходьба и работа со стволом](forester_v04/README.md) — [автономный просмотрщик](forester_v04/onar-motion.html), [архив](archives/onar-v04.zip).
 
