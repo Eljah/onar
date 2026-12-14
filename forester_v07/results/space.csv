@@ -1,0 +1,13 @@
+carry,width_m,swept_width_m,pair,separation_mm
+0,5.2573,6.5601,Tie-RollGFT,188.46
+0,5.2573,6.5601,Tie-FlexWheel,67.5
+0,5.2573,6.5601,FlexGFT-KdriveWheel,40.0
+0,5.2573,6.5601,CrankH-FlexWheel,52.5
+0,5.2573,6.5601,Thigh-Gripper,120.22
+0,5.2573,6.5601,Shin-Foot,75.2
+1,5.2573,6.6447,Tie-RollGFT,189.68
+1,5.2573,6.6447,Tie-FlexWheel,67.5
+1,5.2573,6.6447,FlexGFT-KdriveWheel,40.0
+1,5.2573,6.6447,CrankH-FlexWheel,52.5
+1,5.2573,6.6447,Thigh-Gripper,1240.01
+1,5.2573,6.6447,Shin-Foot,77.23
