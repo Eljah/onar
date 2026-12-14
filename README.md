@@ -4,6 +4,8 @@
 
 ## Новые исследования
 
+- [v09 · Переступание пней и компенсация крена](forester_v09/README.md) — [графики](forester_v09/results/terrain.png), [итог по режимам](forester_v09/results/verdict.csv), [исходники и таблицы](archives/onar-v09.zip).
+
 - [v08 · Лесная дорога шириной 3 м](forester_v08/README.md) — [габарит при отходе](forester_v08/cad/road.png), [расчёт зазоров](forester_v08/results/road.csv), [архив](archives/onar-v08.zip).
 
 - [v07 · Электропривод ног и ходьба на 20 и 50 м](forester_v07/README.md) — [CAD](forester_v07/cad/preview.png), [скорости](forester_v07/results/trip.csv), [архив](archives/onar-v07.zip).
