@@ -4,6 +4,8 @@
 
 ## Новые исследования
 
+- [v12 — Подъём с приподнятыми стопами, поперечный уклон и новая GIF](forester_v12/README.md)
+
 - [v11 — Самоподъём со спины, расчёты и GIF](forester_v11/README.md)
 
 - [v10 · Вставание, стабилизация и составная стопа](forester_v10/README.md) — [GIF](forester_v10/results/onar-rise.gif), [расчёт подъёма](forester_v10/results/rescue.csv).
